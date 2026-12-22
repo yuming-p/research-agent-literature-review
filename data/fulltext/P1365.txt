@@ -1,0 +1,2313 @@
+UvA-DARE is a service provided by the library of the University of Amsterdam (https://dare.uva.nl)
+UvA-DARE (Digital Academic Repository)
+Moving towards gender-sensitive urban mobility planning
+Unpacking the role of knowledge
+Nikolaeva, A.; Shakthi, S.
+DOI
+10.1177/00420980251340871
+Publication date
+2026
+Document Version
+Final published version
+Published in
+Urban Studies
+License
+CC BY
+Link to publication
+Citation for published version (APA):
+Nikolaeva, A., & Shakthi, S. (2026). Moving towards gender-sensitive urban mobility planning:
+Unpacking the role of knowledge. Urban Studies, 63(2), 205-224.
+https://doi.org/10.1177/00420980251340871
+General rights
+It is not permitted to download or to forward/distribute the text or part of it without the consent of the author(s)
+and/or copyright holder(s), other than for strictly personal, individual use, unless the work is under an open
+content license (like Creative Commons).
+Disclaimer/Complaints regulations
+If you believe that digital publication of certain material infringes any of your rights or (privacy) interests, please
+let the Library know, stating your reasons. In case of a legitimate complaint, the Library will make the material
+inaccessible and/or remove it from the website. Please Ask the Library: https://uba.uva.nl/en/contact, or a letter
+to: Library of the University of Amsterdam, Secretariat, P.O. Box 19185, 1000 GD Amsterdam, The Netherlands.
+You will be contacted as soon as possible.
+Download date:22 Dec 2026
+
+Debates paper
+Urban Studies
+2026, Vol. 63(2) 205–224
+ Urban Studies Journal Limited 2025
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/00420980251340871
+journals.sagepub.com/home/usj
+Moving towards gender-sensitive
+urban mobility planning: Unpacking
+the role of knowledge
+Anna Nikolaeva
+Amsterdam Institute for Social Science Research, University of Amsterdam, The Netherlands
+S Shakthi
+Amsterdam Institute for Social Science Research, University of Amsterdam, The Netherlands
+Abstract
+Urban mobility planning has the potential to enact more inclusive cities. Yet mobility planning
+around the world largely remains insensitive to gender, despite the rich scholarship on gendered
+mobility in diverse urban contexts. This insensitivity, we argue, is rooted in planning’s epistemic
+dimensions. Analysing what we term mobility planning knowledge through a feminist epistemological
+lens, we highlight the role of power in knowledge production. Through two steps, we offer the
+first comprehensive analysis of the intersections between knowledge and gender insensitivity in
+mobility planning. First, we review existing research on gender-insensitive planning around three
+categories: the basic assumptions underpinning mobility planning; knowledge production; and
+knowledge use practices. Second, we develop a research agenda comprising three directions for
+gender-inclusive planning research and practice: adopting a ‘commoning mobility’ perspective;
+interrogating ‘context’; and expanding planning’s methodological and disciplinary toolkit. Using
+these approaches to analyse gender insensitivities in urban mobility planning, we argue, allows us
+to explore alternative urban imaginaries based on collective, collaborative principles of gender
+justice that further discussions of just mobility transitions.
+Keywords
+care, gender, knowledge, mobility, planning
+Corresponding author:
+Anna Nikolaeva, University of Amsterdam, Postbus 15629,
+Amsterdam 1000 GG, Netherlands.
+Email: A.Nikolaeva@uva.nl
+
+Received January 2024; accepted April 2025
+Introduction
+Across the world, urban mobility planning
+is a crucial site for examining inequality and
+injustice. Inclusive mobility planning has the
+potential
+to
+transform
+urban
+social
+dynamics, including from a gendered per-
+spective (Loukaitou-Sideris, 2020). Every
+day, millions of women avoid leaving home
+or adjust their plans because navigating cit-
+ies poses multiple challenges.1 On average,
+women perform more complex mobilities
+than men: they travel between more stops,
+drive significantly less and rely more on pub-
+lic transportation, walking and, in some con-
+texts,
+cycling
+(Loukaitou-Sideris,
+2020;
+Priya Uteng, 2021). Yet urban planning
+largely prioritises direct travel by car (Levy,
+2013).
+Other
+modes
+of
+transport
+often
+receive less investment and are consequently
+inconvenient,
+risky,
+expensive
+or
+even
+impossible to use. Crucially, harassment
+impacts
+women
+globally
+(Kash,
+2020;
+Moreira and Ceccato, 2021); a 2014 survey
+covering 42 cities around the world discov-
+ered that 82% of female respondents adapt
+travel plans because they fear harassment
+(ILR Worker Institute, 2015). This issue also
+significantly affects LGBTQIA + individu-
+als (Lubitow et al., 2020; Shakibaei and
+Vorobjovas-Pinta, 2024). Exclusion through
+mobility
+intersects
+with
+other
+exclusions
+involving race, ethnicity, caste, income and
+disability (Loukaitou-Sideris, 2020; Phadke
+et al., 2011). Yet, these considerations are
+often overlooked in mobility planning praxis.
+Contemporary urban mobility policy and
+planning are thus not gender neutral but gen-
+der insensitive, reflecting urban planning’s
+broader insensitivity to social difference.
+In this article, we argue that knowledge
+underpinning urban mobility planning –
+what we hereinafter call mobility planning
+knowledge2– lies at the root of much of this
+insensitivity. Feminist urban planning and
+mobility scholars have underscored the need
+for more gender-disaggregated mobility data
+and diverse voices in academic and applied
+research (Priya Uteng, 2021; Sandercock and
+Forsyth, 1992; Singh, 2020). Some well-
+known examples of gender-sensitive planning
+underscore the importance of knowledge
+᪈㾱
+෾ᐲӔ䙊㿴ࡂާ༷
+᧘ࣘ
+वᇩᙗ෾ᐲᔪ䇮Ⲵ▌࣋
+Ǆ❦㘼ˈቭ㇑ᆖ⭼ሩཊṧॆ
+෾ᐲ䈝ຳѝⲴᙗ࡛ॆ
+Ӕ䙊ᐢᴹ
+Ѡᇼ⹄ウˈޘ⨳㤳ത޵ⲴӔ䙊㿴ࡂӽᲞ䙽㕪ѿᙗ࡛
+᭿ᝏᙗǄᡁԜ䇔Ѫˈ䘉⿽═㿶ṩἽҾ㿴ࡂⲴ䇔䇶䇪㔤
+ᓖǄ䙊䗷Ӿྣ
+ᙗѫѹ䇔䇶䇪㿶䀂࠶᷀
+ᡰ䉃ⲴĀӔ䙊㿴ࡂ⸕䇶āˈᡁԜ᨝⽪Ҷᵳ࣋
+൘⸕䇶⭏ӗѝⲴ֌⭘Ǆ
+䙊䗷є↕⹄ウˈᡁԜ俆⅑㌫㔏࠶᷀
+ҶӔ䙊㿴ࡂѝ⸕䇶оᙗ࡛
+═㿶ⲴӔ㓷ޣ㌫˖俆ݸˈᡁԜത㔅йབྷ㊫࡛
+എ亮⧠ᴹޣҾᙗ࡛
+═㿶㿴ࡂⲴ⹄ウüüӔ䙊㿴ࡂⲴสᵜٷ䇮ǃ⸕䇶⭏ӗ৺⸕䇶ᓄ⭘ᇎ䐥˗ަ
+⅑ˈቡᙗ࡛
+वᇩᙗ㿴ࡂ⹄ウоᇎ䐥ˈᡁԜᨀࠪ
+वਜ਼йњᯩੁ
+Ⲵ⹄ウ䇞〻˖䟷⭘ĀӔ䙊ޡӛॆ
+ā㿶䀂ǃ䀓ᶴĀ䈝ຳā
+޵⏥ǃԕ৺ሩ㿴ࡂⲴᯩ
+⌅䇪оᆖ、ᐕާ
+ᓃҸԕᤃኅǄᡁԜ䇔Ѫˈ䙊䗷к䘠ᯩ
+⌅࠶᷀
+෾ᐲӔ䙊㿴ࡂѝⲴᙗ࡛
+═㿶⧠䊑ˈᡁԜᗇԕ᧒㍒สҾᙗ࡛
+↓ѹⲴ䳶փॿ֌৏ࡉⲴᴯԓᙗ෾ᐲᜣ䊑ˈӾ㘼᧘䘋ޜ↓Ӕ䙊䖜රⲴ
+䇘䇪Ǆ
+
+ޣ䭞䇽
+➗ᣔǃᙗ࡛
+ǃ⸕䇶ǃӔ䙊ǃ㿴ࡂ
+206
+Urban Studies 63(2)
+
+production
+in
+planning
+practice.
+For
+instance, as part of their widely discussed
+efforts to be gender inclusive, city adminis-
+trators in Vienna have adapted existing
+methods of data collection – surveys and
+observations – or mobilised new methods
+(Charafi, 2023). These discussions, however,
+have rarely drawn inspiration from feminist
+epistemologies to critically examine mobility
+planning knowledge and reveal how power
+relations undergird knowledge production.
+In other words, a comprehensive analysis of
+the intersections between knowledge and
+gender insensitivity in mobility planning is
+lacking. This article addresses this gap by
+synthesising relevant insights from the litera-
+ture and developing a research agenda that
+builds directly on that synthesis. This contri-
+butes to broader discussions of just mobility
+transitions, which emphasise that the equita-
+ble redistribution of resources should be
+accompanied by a focus on epistemic justice
+(Schwanen, 2021; Sheller, 2018; Smeds et al.,
+2023) and structural invisibilities, ignorance
+and ‘undone science’ in mobility research
+and planning (Joelsson and Scholten, 2019;
+Lowe, 2021; Nikolaeva, 2024).
+The next section outlines our approach to
+‘knowledge’ and presents key ideas from fem-
+inist epistemologies. It demonstrates why
+interrogating knowledge is crucial for addres-
+sing systemic inequalities and lays the foun-
+dation for the remainder of the article. Next,
+through a narrative review, we discuss the
+state of the art on gender insensitivity’s epis-
+temic dimensions in urban mobility planning.
+Our discussion is organised around three dis-
+tinct yet interrelated and mutually reinforcing
+themes: the assumptions behind mobility
+planning; the production of knowledge; and
+the uses of knowledge. We carry this three-
+pronged framework into the following sec-
+tion, in which we develop a research agenda.
+Interweaving our discussion of assumptions
+behind mobility planning knowledge, knowl-
+edge production and use into our core
+arguments, we highlight the role of these fac-
+tors in furthering (gender-)inclusive planning
+research and practice.
+Unpacking mobility planning
+knowledge from a feminist
+perspective
+Urban planning scholarship has engaged
+with the question of knowledge by looking
+at the interaction between different types of
+knowledge
+in
+planning
+(Rydin,
+2007;
+Stepanova and Saldert, 2022). In these dis-
+cussions,
+‘knowledge’
+is
+often
+narrowly
+understood in terms of a ‘knowledge claim’:
+a claim ‘to understanding certain causal rela-
+tionships’ (Stepanova and Saldert, 2022: 2–
+3). We have chosen a broader approach,
+which exposes planning knowledge’s inher-
+ent injustices and exclusions. This approach
+foregrounds the basic assumptions structur-
+ing knowledge (concepts, frameworks and
+ways of framing problems) as well as pro-
+cesses of producing and using knowledge.
+Our approach resonates with Schwanen’s
+critique of transport knowledge, where knowl-
+edge is defined as ‘an arrangement of dis-
+courses,
+procedures,
+institutions,
+habits,
+moralities and materialities that responds to
+what is seen as a problem in a given context’
+(Schwanen, 2018b: 2). Focusing on colonial-
+ism’s impact on transport, Schwanen (2018b)
+traces dominant framings of transport-related
+issues in scholarship and practice. These
+include, for instance, a focus on efficiency and
+reliance on quantitative approaches and mod-
+elling, which have shaped planning practice
+and people’s everyday mobility experiences.
+This kind of critique rests on the premise that
+there is an inescapable, mutually reinforcing
+relationship between knowledge and power
+(Foucault, 1980: 52). This relationship, we
+argue, cannot be problematised if one relies
+on a narrow definition of knowledge as a
+‘knowledge claim’. Oppressive power struc-
+tures, be they colonialism, patriarchy or the
+Nikolaeva and Shakthi
+207
+
+entanglement of the two, manifest in the ‘phi-
+losophical ideas, methodological practices,
+theories and modes of problematisation’ that
+constitute
+mobility
+planning
+knowledge
+(Schwanen, 2018b: 3).
+Planning and mobility scholarship has
+only recently recognised this entanglement
+of social injustice and knowledge produc-
+tion. For example, the notion of epistemic
+injustice (Fricker, 2009) has been mobilised
+to ‘bring foundational issues regarding [plan-
+ning] knowledge formation and articulation
+to the fore’ (Smeds et al., 2023: 4). For this
+strand of thought, it is not enough to high-
+light gaps in available data and their possible
+impact. Beyond this, scholars must establish
+who is granted epistemic authority and
+whose needs and worldviews underpin deci-
+sion making and shape mobility futures
+(Beebeejaun, 2017; Schwanen, 2021; Sheller,
+2018; Verlinghieri and Schwanen, 2020).
+On this basis, we investigate the epistemic
+drivers of gender insensitivity in urban mobi-
+lity planning. To that end, we mobilise key
+ideas from feminist epistemologies, which
+have been crucial for theorising how differ-
+ent types of power relations shape and are
+shaped by knowledge production (Crasnow
+and Intemann, 2024; Hill Collins, 2009).
+The first idea is that knowledge is always
+limited, partial and situated; there is no such
+thing as a generic or abstract ‘knower’, for
+people’s social locations and experiences
+shape their perspectives. As Crasnow and
+Intemann (2024: 18) argue,
+the abstract knower is in fact not generic but
+reflects the characteristics of its inventors –
+men situated in dominant positions in society.
+. [T]he social location of the knower affects
+how and what can be known and so any
+account of knowledge should acknowledge the
+social and material context of knowers.
+Differences between knowing subjects are
+‘socially structured and systematic’ (Grasswick,
+2018). What is more, they are embedded in
+power relationships, such as patriarchal rela-
+tionships. Feminist epistemologies emphasise
+that all knowledge production is gendered,
+which shapes the concepts and frameworks
+adopted,
+what
+is
+known
+(and
+remains
+unknown) and who is heard (or unheard) in
+scientific and professional domains (Crasnow
+and Intemann, 2024). Feminist scholars have
+examined the consequences of men’s histori-
+cal dominance in multiple fields of knowl-
+edge,
+from
+biology
+(Birke,
+2019)
+to
+architectural practice (Matrix, 2022). In so
+doing, they have highlighted androcentric
+assumptions, sexist values, gendered knowl-
+edge gaps, exclusions of certain groups, the
+dismissal of data and other forms of episte-
+mic injustice. Our article conducts a similar
+investigation in the field of mobility planning
+– the first such analysis to be undertaken in a
+holistic manner.
+The second idea, related to the first, is
+that, as Black feminist scholars have argued,
+social locations are not limited to gender but
+include other facets of one’s identity and
+experiences (Crenshaw, 1989). These inter-
+sections have epistemic consequences (Hill
+Collins, 2009). From biology to urban plan-
+ning, academic and professional fields have
+been shaped by sexism, ableism, racism and
+other forms of structural discrimination.
+Moreover, interrogating colonialism and its
+afterlives has generated insights that de-
+centre
+dominant
+regimes,
+demonstrating
+how the ‘the western gaze fixes meaning and
+associations within an epistemic framework
+that is recognisable’ to those with structural
+authority (Tolia-Kelly, 2016: 904–905). Our
+critique of mobility planning builds on both
+feminist and postcolonial insights to argue
+for the ‘worlding’ of planning theory and
+practice (Roy, 2009).
+The third idea is that knowing subjects
+are interdependent. Closely linked to the
+situatedness
+of
+knowledge,
+this
+notion
+emphasises that because their knowledge is
+always limited, ‘knowers’ must interact with
+208
+Urban Studies 63(2)
+
+others to diversify perspectives and thereby
+‘increase the reliability of one’s knowing’
+(Grasswick, 2018). This insight emphasises
+the importance of reflecting on positional-
+ity: the way in which one’s social location
+influences one’s research. The first two
+ideas expose how institutions and fields,
+which have historically been dominated by
+certain groups and shaped by structures
+such as patriarchy or colonialism, have
+produced
+knowledge
+that
+reinforces
+unequal power dynamics. This third idea
+opens up generative possibilities for reima-
+gining knowledge production.
+The idea that knowledge is produced
+through interaction leads feminist epistemol-
+ogists to explore the ethical dimensions of
+knowing and to see the ethical and epistemic
+as
+fundamentally
+entangled
+(Grasswick,
+2018). In particular, we must consider episte-
+mic violence, which derives from powerful
+actors’ failure to actively listen to and engage
+with marginalised voices (Dotson, 2011).
+Discussions of these issues focus not only on
+explicating how various fields of knowledge
+reproduce biased views of world but also on
+the dynamics of interaction between different
+groups, how epistemic authority is contested
+and practices that enable fairer knowledge
+production and, by extension, fairer societies
+(Crasnow and Intemann, 2024; Fuentes and
+Cookson, 2020).
+Building on these ideas, as well as on
+broader critiques of ‘masculinist geographic
+knowledge production’ in human geography
+and urban studies (Peake, 2017: 2333; see
+also Rose, 1993), we posit that exposing the
+gendered epistemic injustices in mobility
+planning knowledge has a radical potential
+that has yet to be realised. Through our
+review in the next section, we unpack these
+epistemic injustices to show how they gener-
+ate gendered exclusions in cities. Inspired by
+the feminist epistemologies outlined here, we
+then offer three directions for inclusive
+urban mobility research.
+Locating knowledge in gender-
+insensitive mobility planning
+Assumptions underpinning mobility
+planning knowledge
+As many scholars have shown, mainstream
+mobility planning is technocratic the world
+over (Bro¨ mmelstroet et al., 2022). It priori-
+tises transport systems’ efficiency (often in
+the service of economic growth) above inclu-
+siveness and neglects how mobility and
+urban infrastructure function as sites of con-
+nection, and conviviality (Glover, 2016).
+Planning focuses on vehicles rather than
+people, managing traffic ‘flows’ and deliver-
+ing infrastructure. This goes hand in hand
+with planners’ view that people on the move
+are discrete, equivalent units without specific
+identities and needs (Law, 1999). In the
+mainstream mobility knowledge apparatus,
+people are therefore
+imagined as inter-
+changeable
+individuals
+moving
+indepen-
+dently of each other (Joelsson and Scholten,
+2019; Law, 1999). Important data collection
+tools (such as travel surveys) and appraisal
+instruments (such as cost–benefit analysis)
+reflect the view of the human being as homo
+economicus: an individual consumer ration-
+ally taking decisions to maximise their utility
+while travelling (Bro¨ mmelstroet et al., 2022;
+Glover, 2016). ‘Smart’ mobilities and data-
+gathering procedures further reinforce these
+assumptions (Singh, 2020).
+Whereas
+these
+assumptions
+underlie
+insensitivity to diverse needs, meanings and
+practices, feminist geographers and mobility
+scholars have identified specifically gendered
+premises in planning. These include norma-
+tive ideas around gender, gendered roles and
+household structures, which implicitly centre
+the
+working
+man
+and
+heteronormative
+middle-class
+family
+(Henriksson,
+2019;
+Sandercock and Forsyth, 1992). These ideas
+are linked to several presumed binaries and
+the spatial separations they entail: the public
+and
+private
+spheres;
+productive
+and
+Nikolaeva and Shakthi
+209
+
+reproductive domains; workplace and home
+(Hanson, 2010; Law, 1999; Ortiz Escalante
+and Gutie´ rrez Valdivia, 2015). The resultant
+zoning of urban functions and long commu-
+tes are a key consequence of these assump-
+tions in mobility planning. A fundamental
+binary affecting urban planning is the dyadic
+construction of gender which is particularly
+oppressive to ‘those whose behaviour, pre-
+sentation
+and
+expression
+fundamentally
+challenge
+socially
+accepted
+gender
+cate-
+gories’ (Doan, 2010: 639).
+These assumptions, the literature sug-
+gests, shape every facet of knowledge pro-
+duction
+in
+planning,
+generating
+gender-
+insensitive
+policies,
+methods
+and
+approaches. Criticising mainstream mobility
+planning, scholars point out that mobilities
+are always embodied and situated and can-
+not be reduced to ‘flows’ and ‘numbers’
+(Joelsson and Scholten, 2019). In the wake
+of the ‘new mobilities’ paradigm, researchers
+argue
+that
+mobilities
+are
+inalienably
+embedded in social relations and that mobi-
+lity experiences are gendered, racialised and
+classed, with minoritised groups enduring
+more
+difficult
+or
+dangerous
+mobilities
+(Cresswell,
+2010;
+Hanson,
+2010;
+Priya
+Uteng, 2021). This is in line with Moser’s
+(2014) formulation of ‘gender planning’,
+which she has since developed into the
+notion of ‘gender mainstreaming’ or ‘trans-
+formation’. These approaches highlight that
+planning should account for multiple fac-
+tors, which frame the urban landscape ‘as a
+complete social unit’, while simultaneously
+considering intersectional experiences of the
+city (Moser, 2012: 439).
+Feminist scholars also argue that public
+and private are intertwined in nuanced,
+context-specific ways. For example, paid
+employment and unpaid care work are often
+entangled, leading to complex daily mobili-
+ties
+(Doherty,
+2021;
+Plyushteva
+and
+Schwanen, 2018). Further, violence inflicted
+by intimate partners profoundly impacts
+survivors’ mobility, and transport services
+can play a role in enabling freedom from
+such violence (Nahar and Cronley, 2021).
+However, mobility planning rarely accounts
+for the interconnectedness of private and
+public domains in shaping mobility experi-
+ences. Moreover, as feminist geographers
+note, people plan, coordinate and carry out
+mobilities with others. Relationships of inter-
+dependency shape all mobilities, including
+those that planners see as ‘individual’, work-
+related trips (Jiro´ n et al., 2020; Plyushteva
+and Schwanen, 2018). Overall, this research
+highlights interdependencies between mobile
+subjects and the centrality of care, social
+relationships
+and
+collective
+decisions
+in
+mobility.
+One especially significant outcome of pre-
+vailing assumptions in transport planning is
+that
+mobilities
+of
+care
+are
+overlooked
+(Go´ mez-Varo and Miralles-Guasch, 2024).
+According to Sa´ nchez de Madariaga and
+Zucchini (2019), the number of trips related
+to care is likely to be very close to the num-
+ber of employment-related trips (see also
+Ravensbergen et al., 2023). Yet, planning
+foregrounds movement related to income-
+generating work outside the home, whereas
+mobilities of care are ‘invisible’ and ‘under-
+valued’
+(Sa´ nchez
+de
+Madariaga
+and
+Zucchini, 2019: 148). Given that women, on
+average, perform the greater share of mobili-
+ties of care, such planning is markedly gen-
+der insensitive.
+This focus on employment-related mobi-
+lity and the conception of movement itself as
+significant only in enabling productive work
+also
+marginalises
+research
+on
+mobilities
+related to leisure and how fun, conviviality
+and connectedness shape people’s desire to
+move within cities (Nikolaeva et al., 2023).
+That said, mobilities of leisure are also
+deeply
+unequal,
+with
+women
+and
+LGBTQIA + individuals having to ‘brave’
+unwelcoming transit and urban environ-
+ments that often impede their ability to
+210
+Urban Studies 63(2)
+
+enjoy
+urban
+movement
+(Law,
+1999;
+Shakibaei and Vorobjovas-Pinta, 2024).
+Finally, the systemic focus on efficiency
+and demand-based planning means that
+planners monitor only those who move
+(Schultheiss et al., 2024), which further
+exacerbates
+the
+invisibility
+of
+women’s
+experiences. Immobile subjects do not repre-
+sent a ‘problem’ to those managing urban
+‘flows’. Consequently, planning tools such
+as travel surveys ignore immobilities, with
+even academic research often foregrounding
+mobility over immobility. Little is known
+about those who are too poor, weak, afraid
+or busy with home-based work to move
+around cities. Women often fall into this
+category and obstacles to their movement
+remain poorly understood (Adeel and Yeh,
+2018). Moreover, immobility can also be a
+choice; this form of gendered immobility is
+similarly underexplored (Hanson, 2010).
+Together, these assumptions result in
+decisions that effectively erase the complex-
+ities of the daily lives of diverse, interdepen-
+dent individuals, including the intersectional
+experiences of women and LGBTQIA +
+individuals. They also directly shape the
+methods and practices of knowledge produc-
+tion, as outlined in the next section.
+The production of knowledge
+Planners and policymakers largely adopt
+knowledge production practices that reflect
+the gender-insensitive assumptions described
+above. This is particularly evident in the
+relative lack of attention given to collecting
+gender-disaggregated
+data
+(Priya
+Uteng,
+2021). Furthermore, an intersectional focus
+(Crenshaw, 1989) in data collection is essen-
+tial for capturing the mobility experiences of
+women
+with
+low
+incomes
+(Montoya-
+Robledo
+and
+Escovar-A´ lvarez,
+2020),
+LGBTQIA + individuals (Lubitow et al.,
+2020), women with disabilities (Iudici et al.,
+2017; Kusters, 2019), women of various ages
+(Nordbakke, 2013; Porter, 2011) and men
+and women belonging to various racial, eth-
+nic and religious groups (Shaker, 2021). As
+these studies show, each of these groups
+encounters mobility (and mobility exclu-
+sions) in different and specific ways, and
+producing knowledge that overlooks their
+intersectional experiences further reinforces
+these exclusions.
+Gender insensitivity in knowledge pro-
+duction also results from the emphasis on
+quantitative methods in data collection and
+analysis (Henriksson, 2019). This issue is
+likewise rooted in the basic tenets of trans-
+portation planning, seen as a technocratic
+discipline relying on ‘numbers’ and ignoring
+the
+complexities
+of
+people’s
+daily
+lives
+(Joelsson
+and
+Scholten,
+2019).
+Scholars
+argue that this privileging of quantitative
+methods
+and,
+more
+recently,
+big
+data
+(Behrendt
+and
+Sheller,
+2024)
+renders
+women’s
+experiences
+invisible,
+impacting
+their mobilities, wellbeing and societal par-
+ticipation. Such methods account for neither
+diversity of experiences, nor emotions, nor
+mobilities’ embodied nature, the latter being
+central to issues around harassment and fear
+in
+public
+transport
+(Sweet
+and
+Ortiz
+Escalante, 2015).
+These challenges are especially compli-
+cated in the Global South, where even quan-
+titative data is not collected as widely or
+systematically, which impacts inclusive pol-
+icymaking (Priya Uteng and Turner, 2019:
+1). Further, planning methods should be
+context specific (Porter et al., 2012; Priya
+Uteng, 2021). For instance, in some regions,
+weekly travel diaries might capture women’s
+mobility better than the more widespread
+practice
+of
+recording
+daily
+trips
+(Priya
+Uteng, 2021).
+The
+categories
+adopted
+in
+producing
+mobility planning knowledge also demand
+scrutiny. This is evident in the way that
+mobility measurement tools reinforce gender
+binaries (Ravensbergen et al., 2019) and in
+Nikolaeva and Shakthi
+211
+
+the treatment of mobilities of care (discussed
+in the previous section). In standard travel
+surveys, mobilities of care are usually split
+into
+separate
+categories
+(e.g.
+shopping,
+escorting, visiting), which obscures their pre-
+valence. This also applies to leisure-related
+mobilities, which are similarly fragmented
+into multiple categories, shrouding both
+their volume (which also approximates that
+of employment-related trips) and the gen-
+dered differences they entail (Sa´ nchez de
+Madariaga and Zucchini, 2019). Knowledge
+production practices, then, reproduce the
+assumed
+priority
+of
+employment-related
+mobility in planning.
+The themes that planners explore and
+prioritise in travel surveys and appraisal
+instruments are also shaped by the traditional
+technocratic perspective, which again clashes
+with equity and inclusivity concerns (Priya
+Uteng, 2021). To advance gender sensitivity,
+scholars have pointed out that mobility
+researchers and planners should investigate
+issues that might be perceived as lying
+‘beyond transport’: safety and security; the
+presence of public toilets in streets and nur-
+sing rooms at transit stations; street mainte-
+nance; and overall neighbourhood planning
+(Loukaitou-Sideris, 2020; Yossa et al., 2024).
+Our final point in this section regards the
+actors
+who
+participate
+in
+processes
+of
+knowledge production. Scholars have high-
+lighted the lack of diversity among transport
+planners and researchers and the resulting
+dearth of multiple perspectives (Lowe, 2021;
+Priya Uteng, 2021). This is an issue not sim-
+ply of representation but also of epistemic
+authority (Beebeejaun, 2017; Henriksson,
+2019). Put differently, if issues that women
+raise are not thought important or even
+articulated in planning discussions and the
+knowledge that women (citizens or planners)
+contribute is not deemed legitimate, their
+perspectives will continue to be overlooked
+(Beebeejaun,
+2017;
+Ortiz
+Escalante
+and
+Gutie´ rrez Valdivia, 2015).
+(Not) using knowledge
+Gendered mobility has attracted widespread
+interest among mobility researchers, plan-
+ning scholars and feminist geographers, as
+the many references cited thus far demon-
+strate. There are also collectives and net-
+works across the world that aim to make
+girls’ and women’s experiences count in
+urban policy and planning (e.g. Collectiu
+Punt 6 in Spain, Jagori in India, the Union
+de l’Action Feminine (UAF) in Morocco).
+Yet, as Sa´ nchez de Madariaga and Zucchini
+(2019: 146) argue, ‘[T]his greater under-
+standing of gender differences in travel has
+not had much impact on how transport sys-
+tems are built and operated’. Why then are
+these attempts to incorporate gendered per-
+spectives often ignored?
+To answer this question, we must return to
+the basic assumptions behind mobility plan-
+ning. Planners tend to view planning as ‘gen-
+der neutral’ (Kash, 2020; Siemiatycki et al.,
+2020). Raising gendered concerns, particularly
+when they are framed as feminist, can gener-
+ate
+resistance
+to
+the
+‘f-word’:
+feminism
+(Porrazzo et al., 2022). Hence, even if data is
+available and planners encounter knowledge
+that challenges their perspectives, they might
+ignore or resist it. Kash (2020), for example,
+describes
+how,
+during
+her
+research
+in
+Colombia and Bolivia, urban planners dis-
+missed numbers based on self-reported sexual
+assault cases in public transit, suggesting that
+women were ‘lying’ or ‘mistaken’.
+More broadly, scholars have argued that
+Eurocentric
+perspectives
+predominate
+in
+academic and applied mobility knowledge
+systems (Priya Uteng, 2021), transport plan-
+ning research being skewed towards the
+views and experiences of transport planners
+and (some) users in the Global North
+(Schwanen,
+2018a).
+Consequently,
+the
+wealth of knowledge(s) on gendered mobi-
+lity from outside these narrow confines does
+not feed into planning approaches. Another,
+related issue is the challenge of integrating
+212
+Urban Studies 63(2)
+
+women’s mobility-related knowledge from
+other policy areas into mobility planning
+(Joelsson and Scholten, 2019). Although
+planners sometimes fail to link transport
+infrastructure to other planning and policy
+issues,
+making
+such
+connections
+can
+improve transport systems’ gender sensitiv-
+ity (Lowe, 2021). Priya Uteng and Turner
+(2019), for example, discuss how quantita-
+tive data on maternal mortality can help
+show where transport intersects with gender
+and healthcare.
+‘Adding’ relevant knowledge to a system
+that does not support gender-sensitive per-
+spectives is challenging: the priorities and
+optics on which planners rely should be
+revisited, starting with planning education,
+which remains ‘deeply embedded in the engi-
+neering domain’ (Priya Uteng, 2021: 53).
+Even focusing on knowledge in planning
+specifically, tools (such as safety audits)
+must be used with realistic expectations and
+as part of a broader, holistic approach to
+gender sensitivity (Priya Uteng et al., 2019;
+Whitzman et al., 2009).
+New directions for the field
+Adopting a commoning mobility
+perspective
+Mainstream mobility knowledge in urban
+planning, we have shown, rests on a narrow,
+exclusionary understanding of what kinds of
+mobilities ‘matter’. Seen through the lens of
+feminist epistemology, this can be attributed
+to the field being dominated by structurally
+powerful social groups, which uphold the
+technocratic vision of planning as a gender-
+neutral discipline and planners as generic,
+self-sufficient knowers. If planning is to
+move towards more inclusive and reliable
+ways of knowing and planning mobilities, it
+must recognise the situatedness and interde-
+pendence of knowing subjects and incorpo-
+rate marginalised views on mobility.
+To move research on gendered mobility
+in this direction, we take up an approach
+focused on ‘commoning mobility’, which has
+emerged as a prominent concept in recent
+scholarship
+on
+just
+mobility
+transitions
+(Bro¨ mmelstroet
+et
+al.,
+2022;
+Nikolaeva
+et al., 2019; Sheller, 2018). From this per-
+spective, which redefines mobility as a ‘col-
+lective good’, mobility is social and shared:
+mobilities are co-produced in that people
+plan and perform mobilities together. Given
+the
+interdependence
+and
+materiality
+of
+mobilities, people shape each other’s lives as
+they move (or remain stationary) at various
+scales (Nikolaeva and Duffhues, 2022). This
+emphasis on co-production and interdepen-
+dency resonates with the feminist urban
+(mobility)
+scholarship
+discussed
+earlier.
+Both
+that
+literature
+and
+our
+proposed
+agenda present an alternative to the domi-
+nant, technocratic vision of mobility, which
+foregrounds
+direct
+individual
+journeys.
+Crucially, and in alignment with the tenets
+of
+feminist
+epistemologies,
+commoning
+mobility emphasises the need to make room
+– in research and planning – for mobility to
+have multiple, socially embedded meanings
+that go beyond speed, efficiency and eco-
+nomic growth. Commoning mobility also
+means investigating and, for practitioners,
+fostering more inclusive and collaborative
+ways
+of
+governing
+mobility
+(Nikolaeva
+et al., 2019).
+The
+commoning
+mobility
+approach
+entails questioning the basic assumptions
+that condition planning’s gender insensitiv-
+ity and intersectional exclusions. It also
+involves
+de-centring
+dominant
+questions,
+categories, themes, methods of knowledge
+production and ways of using knowledge.
+For planning practice, commoning mobility
+knowledge would mean reconstituting mobi-
+lity planning knowledge from multiple van-
+tage points, acknowledging and mobilising
+the embodied, situated knowledges of mar-
+ginalised groups and centring women and
+Nikolaeva and Shakthi
+213
+
+minoritised groups as legitimate knowers.
+The notion of commoning mobility thus
+helps conceptualise alternative approaches
+to mobility knowledges and urban imagin-
+aries that are missing or are marginalised in
+academia and practice.
+To make this proposal more concrete in
+its engagement with the epistemic dimen-
+sions of planning, we first propose linking
+commoning with a feminist ethics of care,
+based on the idea that people are fundamen-
+tally interdependent: ‘to be in the world, is
+to be dependent on others at some point in
+the course of our lifetime’ (Williams, 2020:
+2; see also Gabauer et al., 2022). As we have
+established, for planners, mobility largely
+means the individualised journeys of homo
+economicus. Yet that does not reflect the
+lived reality of many urban inhabitants, who
+are involved in interdependent journeys,
+often related to caring for others and with
+others. Women the world over are more
+involved in care-related tasks (Sa´ nchez de
+Madariaga and Zucchini, 2019); urban pol-
+icy and planning that prioritise multiple
+forms of care therefore have a greater poten-
+tial for redistributing, sharing and easing
+‘life’s work’ (Mitchell et al., 2003). Perhaps
+more importantly, in line with other feminist
+theorists drawing on relational social ontol-
+ogy, we posit that if interdependency is the
+foundation of social life, then care is and has
+always been the fundamental ‘force’ shaping
+cities and mobilities (Gabauer et al., 2022;
+Lawson, 2007; Williams, 2020). Academic
+and applied mobility research foregrounding
+‘homines curans’ (‘caring people’, Tronto,
+2017) and gendered, racialised and classed
+relationships of care is key for advancing
+gender sensitivity in planning.
+To develop research questions and meth-
+odologies able to build visions of differently
+mobile cities, academic and applied mobility
+researchers can place commoning in conver-
+sation with new theories of urban care
+(Williams, 2020) as well as critical (feminist)
+disability theory. Despite having shaped
+feminist thought, the latter is rarely engaged
+with in planning literatures (although see
+recent scholarship by Joelsson et al., 2025;
+Mun˜ oz, 2024). Disability activists and scho-
+lars have developed critiques of assumptions
+in urban planning and design, demonstrat-
+ing how notions of a ‘universal body’ are
+exclusionary (e.g. Hamraie, 2017; Stafford
+et al., 2022). These insights are key for de-
+centring the disembodied, generic knower
+that prevails in transport knowledge.
+Secondly, a commoning mobility lens con-
+tends that mobility’s dominant meaning in
+planning is divorced from its situated mean-
+ings. Mobility planning therefore rests on an
+impoverished vision of social life; neglects
+various collective experiences, meanings and
+needs; and remains oblivious to the latter’s
+marginalisation in planning. Consider the
+example of play and leisure, which, although
+fundamental for the mental and physical
+wellbeing of persons of all ages, are margina-
+lised in planning research and practice (Hartt
+et al., 2024). Importantly, women, girls and
+other minoritised groups are often excluded
+from having fun in the city (Clark and
+Sayers,
+2025;
+Phadke
+et
+al.,
+2011).
+Experiences of playing or having fun are
+linked to mobilities, which not only enable
+people to get to places where they can have
+fun but can constitute forms of play and
+enjoyable activities in themselves (Nikolaeva
+et al., 2023). Play enhances individual well-
+being and results in collective experiences of
+joy, empowerment, healing and even resis-
+tance
+(Akkad,
+2023;
+Clark
+and
+Sayers,
+2025). Drawing on her work in Karachi,
+Kirmani (2020: 12), while cautious of roman-
+ticising mobility under oppressive conditions,
+indicates that fun mobilities can offer ‘agen-
+tive possibilities’ even where girls and women
+are subject to multiple oppressions and con-
+straints. Illuminating intersections between a
+feminist ethics of care, commoning mobility
+and urban joy, Clark and Sayers (2025) show
+214
+Urban Studies 63(2)
+
+how skateboarding during the COVID-19
+pandemic in London improved wellbeing
+and fostered a sense of community among
+girls and non-binary young people.
+Commoning mobility knowledge produc-
+tion means centring such voices and experi-
+ences in academic and applied research; this
+helps rethink cities around shared mobilities
+that allow for social interaction, connected-
+ness, caring practices and the imagining of
+mobility’s other meanings. This invites using
+methods of knowledge production that can
+both draw from and elicit mobility’s social
+and shared meanings that emphasise the inter-
+dependency of knowers, such as collective
+storytelling (Ortiz and Millan, 2022), commu-
+nity story circles (Curthoys et al., 2012), the-
+atre
+(Lepere
+and
+Mlangeni,
+2020)
+and
+collaborative filmmaking (Salimbeni, 2023).
+Finally, we posit that more research is
+needed on the question of whose knowledge
+counts in planning praxis, how different
+forms of ignorance operate in urban mobility
+policy (Nikolaeva, 2024) and how planners
+engage with knowledge that challenges their
+beliefs. We underscore the importance of
+investigating how planners’ subjective experi-
+ences
+shape
+their
+professional
+views
+(Henriksson, 2019). Commoning mobility
+knowledge means asking who is deemed an
+‘expert’ on gender-sensitive planning, why
+some types of knowledge are dismissed and
+which pathways might generate a more inclu-
+sive knowledge culture. These questions,
+which resonate with the ideas of situated
+knowledge and knowers’ interdependence,
+are key to grasping planning’s insensitivities.
+Methodologically,
+action
+research,
+focus
+groups with planners and activists and insti-
+tutional ethnography offer rich possibilities
+for studying these topics.
+Situating planning theory
+In addition to questioning whose knowledge is
+privileged and what is considered ‘expertise’ in
+specific planning cases (Lowe et al., 2023;
+Sheller, 2018; Smeds et al., 2020), we argue that
+transport researchers must grapple with the
+knowledge base of planning theory. More spe-
+cifically, realising inclusive transport planning
+(not least in the domain of gender) requires
+expanding our referent points beyond domi-
+nant sites of planning research. This is strongly
+tied to assumptions in planning, including a
+certain degree of uniformity in assessing trans-
+port systems and their use that risks overlook-
+ing contextual challenges faced by women
+outside these settings. This has been under-
+scored in urban studies more broadly, with a
+number of striking critiques of knowledge pro-
+duction in the transnational academy showing
+that the Global North is often cast as the pri-
+mary site of theorisation, whereas the Global
+South is reduced to a location for empirical
+investigation (Robinson, 2006). This literature
+argues persuasively for the disavowal of view-
+points that present ‘cities of the global South
+as little more than variations on a universal
+form’ (Robinson and Roy, 2016: 181).
+Research on and from the South includes
+the rich body of postcolonial scholarship
+that shows how privileging certain forms of
+knowledge over others reinforces existing
+hierarchies in the academy and beyond
+(McEwan, 2002). Aiming to disrupt these
+inequalities in power,
+access
+and reach
+demands that researchers interrogate how
+and why certain locations become the ‘cen-
+tre’ of theorisation (Raghuram et al., 2009:
+9). This critique highlights the relationality
+of places, globalised processes and (post)co-
+lonial legacies that continue to shape urban
+formations from local to transnational scales
+(Raghuram et al., 2009). Shifting away from
+the current metropoles of theory can also
+generate novel ways of researching mobility.
+A focus on ‘inter-referencing’ (Roy and
+Ong, 2011), for example, can demonstrate
+how transport planning in a specific (Global
+South) context is transnational and dialogi-
+cal, circumventing conventional Northern
+Nikolaeva and Shakthi
+215
+
+sites to draw instead on other Southern
+urban
+models
+(see
+also
+Wood,
+2015).
+Implementing these approaches in (gender-
+inclusive)
+transport
+research
+requires
+a
+deeper investigation into the very roots of
+the field – its assumptions – to unsettle
+dominant
+languages
+and
+methods
+–
+or
+knowledge production and use – that have
+been linked to historical sites of global
+power (Schwanen, 2018a).
+Simply calling for more research from
+‘elsewhere’, however, is insufficient; such an
+approach risks, once again, relegating such
+work to the sole domain of the ‘empirical’,
+casting it as particular and lacking wider
+purchase. We are particularly drawn to
+Roy’s (2009) concept of ‘worlding’, an influ-
+ential formulation in planning research that
+aims to unsettle existing orthodoxies in
+knowledge production and use. Worlding is
+about moving beyond Global North frame-
+works; policy mobilities’ circulatory pat-
+terns; globalisation; and how these processes
+construct
+subjectivities.
+Echoing
+this
+approach, Castan˜ eda’s (2021) discussion of
+worlding in research on cycling identifies
+multiple ways of globalising the field, includ-
+ing reworking perspectives on mobility’s
+meanings, producing situated research and
+highlighting transfers of knowledge and
+innovation from the South.
+Building on this, we ask how ‘worldviews,
+theories, concepts, methods and research
+practices . [can] move and be moved differ-
+ently’ when analysing gender sensitivity in
+planning research (Schwanen, 2018a: 469).
+Here, we return to our feminist epistemolo-
+gical approach, which emphasises the need
+for situated research and practice. Beginning
+with the premise that ‘all theory is located’
+(Lawhon and Truelove, 2020: 13), we draw
+from Hanson’s emphasis on ‘context’ in
+understanding linkages between gender and
+mobility, which is critical for understanding
+and challenging planning assumptions. In
+particular, Hanson (2010) discusses the need
+for situated research that can simultaneously
+generate and engage with portable concepts.
+While shaped by local specificities, variegated
+transport systems can present novel insights
+for research and policymaking, including in
+currently dominant sites of knowledge pro-
+duction. By finding ways of making knowl-
+edge move spatially, this approach does not
+gloss over differences produced by ‘context’
+but
+instead
+urges
+researchers
+to
+think
+through and beyond these differences to
+identify broader patterns. By disaggregating
+theory into its component parts (Lawhon
+and Truelove, 2020), this approach takes the
+‘specific’ – regardless of location – into the
+domain of the ‘general’.
+To illustrate this point, we consider the
+example of gender-segregated compartments
+in public transport systems, which have been
+adopted in some cities in the Global South.
+On the surface, this can be viewed as a loca-
+lised phenomenon that reflects context-specific
+gender norms around women’s (and men’s)
+behaviour in public spaces. Certainly, ‘differ-
+ence’ matters here and variations even between
+Southern locations – for example, Delhi’s
+metro and Tehran’s public bus system – must
+be unpacked. However, these cases also pro-
+vide insights into various topics: how planners
+respond to gendered demands from citizens
+exercising political choice (Shahrokni, 2020);
+how street sexual harassment is navigated
+(Phadke, 2012); and experiences of freedom
+and pleasure in mobility (Tara, 2011). These
+are all broader facets of gendered mobility,
+which can translate to other locations. Once
+again, this example highlights the relevance of
+our framework, which brings together assump-
+tions, knowledge production and knowledge
+use, in advancing gender-sensitive planning
+scholarship and practice.
+Methodological and disciplinary knowledges
+Assumptions within planning, as we outlined
+previously, both shape and are shaped by
+216
+Urban Studies 63(2)
+
+methodological choices in research and prac-
+tice. Importantly, this connects to knowledge
+production: planning research on themes
+such as gendered mobility or care work and
+transport continues to rely on quantitative
+methods (Henriksson, 2019), with qualitative
+methods remaining underutilised. As we
+argued earlier, this can lead to gendered gaps
+in the production of knowledge.
+Yet qualitative methods, applied crea-
+tively, purposefully and meaningfully, can
+provide valuable insights when exploring
+gendered inequalities in the uses and mean-
+ings of transport. Here, ‘listening’ can serve
+as a method (Bennett et al., 2015; Ratnam,
+2019), where pauses, silence and non-verbal
+communication can help uncover mobility’s
+economic, social and cultural meanings.
+Moreover,
+qualitative
+methods
+extend
+beyond the more conventional methods used
+in gendered mobility research, such as inter-
+views or participant observation. Visual
+methods, for example, can capture the com-
+plexities of marginalisation in novel ways
+(Franco, 2023; Mun˜ oz, 2020). Participatory
+approaches such as storytelling (Joshi and
+Bailey, 2023) can centre the knowledge(s) of
+women and other minoritised groups (Ortiz
+Escalante and Gutie´ rrez Valdivia, 2015), as
+discussed in the commoning mobility sec-
+tion, while ‘visceral’ methods, which fore-
+ground
+sensory
+engagement
+(Sweet
+and
+Ortiz Escalante, 2015), can shed light on
+embodied and affective aspects of gendered
+mobility experiences.
+We do not argue, however, that qualita-
+tive methods are infallible. As Butz and
+Cook (2018: 82) write of mobile methods,
+any
+research
+method
+can
+potentially
+‘instantiate mobility injustice’. Hence, the
+selection and application of research meth-
+ods (and, indeed, the entirety of the research
+process) must be carried out with a deep sen-
+sitivity to research context and researcher
+positionality. This is because, as feminist
+epistemological approaches to knowledge
+production
+highlight,
+it
+is
+necessary
+to
+acknowledge how our viewpoints are subjec-
+tive, situated and partial. Yet urban plan-
+ning scholarship still provides little insight
+into researchers’ intersectional identities and
+how this impacts methodological choices,
+challenges
+and
+outcomes
+(Beebeejaun,
+2022).
+Exploring ‘positionality’ does not mean
+creating
+a
+‘laundry
+list’
+(Kohl
+and
+McCutcheon, 2015: 747) that catalogues
+every axis of one’s intersectional identity,
+but understanding how these intersections
+shape our experiences in our research loca-
+tions. Greater self-reflexivity is therefore
+needed among those studying (and practis-
+ing) planning. Ethical research entails self-
+reflexivity; revealing ‘how one is inserted in
+grids of power relations’ (Sultana, 2007:
+376) is crucial through the research process,
+including
+analysis,
+writing
+and
+dissemination.
+For mobility researchers (especially those
+who interrogate sites of power, exclusion
+and inequality), incorporating self-reflexivity
+into methodological praxis can help reshape
+both research approaches and outcomes.
+This includes instances of studying ‘up’ –
+engaging with ‘elites’ or people in positions
+of power – which is often the case in urban
+planning research. It is vital to unpack these
+‘relationships
+of
+power’
+and
+how
+they
+impact researchers’ access to information
+and resources (Rice, 2010: 74; see also
+Mukherjee, 2017; Mullings, 1999). More
+broadly, planning research should acknowl-
+edge that all research projects, even the most
+carefully planned, coordinated and executed,
+are inherently ‘messy’ (Billo and Hiemstra,
+2013). Thinking through methodological dis-
+comfort (Shakthi, 2020) or ‘failure’ as inher-
+ent to research (Dutta, 2020; Harrowell
+et al., 2018) can create transparency in
+research praxis, and can be a productive
+exercise that pushes our work in new direc-
+tions.
+We
+therefore
+advocate
+for
+Nikolaeva and Shakthi
+217
+
+methodological
+interventions
+(such
+as
+reflecting on researcher positionality) that
+can disrupt ‘the indomitable authority of the
+author’ (Mullings, 1999: 349), thereby open-
+ing urban planning research to wider scho-
+larly and non-academic representation.
+Closely related to methodology, we fur-
+ther
+call
+for
+cross-disciplinary
+dialogue,
+echoing inclusive mobility scholars who have
+underscored the need to incorporate more
+perspectives from the social sciences and
+humanities into planning research (Ryghaug
+et al., 2023). Moving across disciplines can
+reveal the longer histories of current trans-
+port systems and unpack transport users’
+lived experiences. Carrying language and
+concepts across disciplinary divides can shed
+light on how mobility is an active, processual
+formation that is constantly being made and
+remade by contextual interactions between
+social, cultural, economic and historical fac-
+tors (Davidson, 2021).
+For example, a rich, interdisciplinary
+scholarship
+on
+gendered
+experiences
+of
+mobility provides a textured, multifaceted
+view of how gender and mobility intersect
+(Hanson, 2010). However, this research sel-
+dom centres concerns that interest planners,
+such as infrastructure, which can lead to it
+being overlooked by transport scholars and
+practitioners. Much of the research on gen-
+dered mobility in South Asia, for example,
+shows that decision makers often interpret
+women’s ‘safety’ in terms of ‘protection’
+(reflecting
+broader
+societal
+perspectives),
+which can translate into the surveillance of
+women and working-class men (Phadke
+et al., 2011; Shakthi, 2022). Consequently,
+planning
+and,
+by
+extension,
+planning
+research in these regions does not necessarily
+consider the freedom to move through public
+spaces as a requirement for gender-sensitive
+mobility policies.
+Citation is also a fundamental way in
+which disciplines are constructed (Ahmed,
+2013); expanding gender-sensitive planning
+research’s knowledge base requires grap-
+pling with the field’s masculinist, heteronor-
+mative underpinnings (Lowe, 2021) – which
+links to both assumptions about and the pro-
+duction of knowledge – and how these shape
+citation practices or the uses of knowledge.
+This has a strong connection to planning
+education (Priya Uteng, 2021), as we argued
+in the review section. Given the breadth of
+any scholarly field (including planning), cita-
+tional gaps are inevitable; however, we ask,
+what do researchers leave out in remaining
+within disciplinary silos, particularly when
+attempting to foreground gender sensitivity
+and epistemic justice? A systematic review of
+citation practices could be a first step in
+bringing together work from different fields
+and understanding how and why disciplines
+do not currently ‘speak’ to each other.
+Conclusions
+Centring gender sensitivity opens up possibi-
+lities for making urban mobility planning
+more inclusive; moreover, it offers a chance
+to rethink mobility planning knowledge. In
+this article, we have built on the rich and
+diverse literature on gendered mobilities and
+feminist urban planning, focusing on knowl-
+edge’s
+role
+in
+variously
+advancing
+and
+impeding gender-sensitive urban mobility
+planning. Adopting a feminist epistemolo-
+gical lens, we have reviewed and synthe-
+sised research on gender and planning
+processes, sorting key insights into three
+distinct but related categories: planning’s
+basic assumptions, the ways that knowl-
+edge is produced and the ways it is used.
+Building on this, we proposed a research
+agenda,
+indicating
+three
+strategies
+for
+future research on gendered mobilities:
+adopting a ‘commoning mobility’ perspec-
+tive, attending to context and speaking
+across disciplines while incorporating fem-
+inist methodological perspectives.
+218
+Urban Studies 63(2)
+
+Our overarching purpose has been to pro-
+vide researchers with tools to disrupt con-
+ventional
+categories
+and
+systems
+in
+mainstream mobility planning and to rethink
+– or to ‘common’ – the meaning of mobility
+in ways that are attuned to complex social
+realities and (gendered) relationships. Urban
+scholars must facilitate the remaking of
+mobility
+knowledges
+in
+inclusive
+ways,
+reaching across disciplinary contexts and
+meaningfully engaging with diverse socio-
+spatial locations while recognising their own
+positionality. Urban experiences of mobility
+and immobility are gendered; planning that
+is insensitive to (intersectional) gendered
+experiences maintains and reproduces exclu-
+sionary
+environments,
+services
+and
+dis-
+courses.
+Interrogating
+current
+gender
+insensitivities and the invisibilities they pro-
+duce will allow researchers to explore alterna-
+tive urban imaginaries, based on collective,
+collaborative principles of feminist scholar-
+ship and activism. By centring urban mobi-
+lity planning’s epistemic dimensions, we have
+argued that understanding the role of knowl-
+edge in producing gender-insensitive mobility
+policy is key to advancing inclusive cities and
+achieving just mobility transitions.
+Declaration of conflicting interests
+The author(s) declared no potential conflicts of
+interest with respect to the research, authorship,
+and/or publication of this article.
+Funding
+The author(s) disclosed receipt of the following
+financial support for the research, authorship,
+and/or publication of this article: The authors are
+grateful for the financial support from The
+Amsterdam Institute for Social Science Research
+for the research leading to this publication.
+ORCID iD
+Anna Nikolaeva
+https://orcid.org/0000-0001-
+8507-2772
+Notes
+1.
+Although here we focus primarily on the cate-
+gory of ‘women’ (i.e. those who identify as
+women),
+gender
+insensitivity
+in
+planning
+research and practice is by no means limited
+to this group. There is a dire need to consider
+the needs and experiences of groups that are
+marginalised based on gender and sexual
+identity
+in
+mobility
+planning
+practice
+(Lubitow et al., 2020), and many of the
+points raised in this article also apply to this
+broadly defined group. Men too often cannot
+move as they wish: the intersecting dimen-
+sions of race, class, ethnic and religious iden-
+tity, disability, caste and so forth shape their
+mobilities in context-specific ways.
+2.
+We use ‘mobility planning knowledge’ in pre-
+ference to ‘transport planning knowledge’ to
+foreground people and their diverse and
+social lived experiences rather than transport
+systems.
+References
+Adeel M and Yeh AGO (2018) Gendered immo-
+bility: Influence of social roles and local con-
+text
+on
+mobility
+decisions
+in
+Pakistan.
+Transportation Planning and Technology 41(6):
+660–678.
+Ahmed S (2013) Making feminist points. Feminist
+Killjoys. Available at: https://feministkilljoys.-
+com/2013/09/11/making-feminist-points/
+(accessed 19 October 2023).
+Akkad RH (2023) Occupied joy: The politics of
+skateboarding in Palestine. American Quar-
+terly 75(3): 543–566.
+Beebeejaun Y (2017) Gender, planning, and epis-
+temic injustice. In: Bevir M, McKee K and
+Matthews P (eds) Decentring Urban Govern-
+ance: Narratives, Resistance and Contestation.
+London: Routledge, pp.67–88.
+Beebeejaun Y (2022) Race, gender, and position-
+ality in urban planning research. International
+Journal
+of
+Qualitative
+Methods
+21:
+160940692110661.
+Behrendt F and Sheller M (2024) Mobility data
+justice. Mobilities 19(1): 151–169.
+Bennett K, Cochrane A, Mohan G, et al. (2015)
+Listening. Emotion Space and Society 17:
+7–14.
+Nikolaeva and Shakthi
+219
+
+Billo E and Hiemstra N (2013) Mediating messi-
+ness: Expanding ideas of flexibility, reflexivity,
+and embodiment in fieldwork. Gender Place &
+Culture 20(3): 313–328.
+Birke L (2019) Feminism and the Biological Body.
+Edinburgh: Edinburgh University Press.
+Bro¨ mmelstroet MT, Mladenovic´ MN, Nikolaeva
+A, et al. (2022) Identifying, nurturing and
+empowering alternative mobility narratives.
+Journal of Urban Mobility 2: 100031.
+Butz D and Cook N (2018) Mobile methods, epis-
+temic justice and mobility justice. In: Cook N
+and Butz D (eds) Mobilities, Mobility Justice
+and Social Justice. London: Routledge, pp.81–
+97.
+Castan˜ eda P (2021) Cycling case closed? A situ-
+ated response to Samuel Nello-Deakin’s ‘Envi-
+ronmental determinants of cycling: Not seeing
+the forest for the trees?’ Journal of Transport
+Geography 90: 102947.
+Charafi S (2023) Gender mainstreaming and
+intersectionality in urban policies: Case studies
+of Austria and Spain. Tijdschrift voor Gender-
+studies 26(1): 38–55.
+Clark S and Sayers E (2025) Skateparks as com-
+munities of care: The role of skateboarding in
+girls’ and non-binary youth’s mental health
+recovery during lockdown. Pedagogy Culture
+and Society 33(2): 613–632.
+Crasnow SL and Intemann K (2024) Feminist
+Epistemology and Philosophy of Science: An
+Introduction,
+1st
+edn.
+New
+York,
+NY:
+Routledge.
+Crenshaw K (1989) Demarginalizing the intersec-
+tion of race and sex: A black feminist critique
+of antidiscrimination doctrine, feminist theory
+and antiracist politics. University of Chicago
+Legal Forum 1: 139–167.
+Cresswell T (2010) Towards a politics of mobility.
+Environment and Planning D Society and Space
+28(1): 17–31.
+Curthoys L, Cuthbertson B and Clark J (2012)
+Community story circles: An opportunity to
+rethink the epistemological approach to heri-
+tage interpretive planning. Canadian Journal
+of Environmental Education 17: 173–187.
+Davidson AC (2021) Radical mobilities. Progress
+in Human Geography 45(1): 25–48.
+Doan PL (2010) The tyranny of gendered spaces
+– Reflections from beyond the gender dichot-
+omy. Gender Place & Culture 17(5): 635–654.
+Doherty J (2021) Mobilizing social reproduction:
+Gendered mobility and everyday infrastruc-
+ture in Abidjan. Mobilities 16(5): 758–774.
+Dotson K (2011) Tracking epistemic violence,
+tracking practices of silencing. Hypatia 26(2):
+236–257.
+Dutta M (2020) Turning productive failures into
+creative possibilities: Women workers shaping
+fieldwork methods in Tamil Nadu, India. Geo-
+graphical Review 110(1–2): 145–159.
+Foucault M (1980) Prison talk. In: Gordon C
+(ed.)
+Power/Knowledge:
+Selected
+Interviews
+and Other Writings 1972–1977. New York,
+NY: Pantheon Books, pp.37–54.
+Franco T (2023) A transport of one’s own:
+Women in contemporary Mexico City’s public
+transport through the lens of photojournalism.
+Urban Studies 60(15): 3143–3157.
+Fricker M (2009) Epistemic Injustice: Power and
+the Ethics of Knowing. Oxford: Oxford Univer-
+sity Press.
+Fuentes L and Cookson TP (2020) Counting gen-
+der (in)equality? A feminist geographical cri-
+tique of the ‘gender data revolution’. Gender
+Place & Culture 27(6): 881–902.
+Gabauer A, Knierbein S, Cohen N, et al. (eds)
+(2022) Care and the City: Encounters With Urban
+Studies. New York, NY: Taylor & Francis.
+Glover L (2016) Community-Owned Transport.
+London and New York, NY:
+Taylor
+&
+Francis.
+Go´ mez-Varo I and Miralles-Guasch C (2024)
+Assessing mobility of care: An overview of the
+approaches and current challenges for mobi-
+lity research. In: Preston V (ed.) Handbook of
+Gender and Mobilities. Cheltenham: Edward
+Elgar, pp.152–166.
+Grasswick H (2018) Feminist social epistemology.
+The
+Stanford
+Encyclopedia
+of
+Philosophy.
+Available
+at:
+https://plato.stanford.edu/
+archives/fall2018/entries/feminist-social-episte-
+mology/ (accessed 14 October 2024).
+Hamraie A (2017) Building Access: Universal
+Design and the Politics of Disability. Minnea-
+polis, MN: University of Minnesota Press.
+220
+Urban Studies 63(2)
+
+Hanson S (2010) Gender and mobility: New
+approaches for informing sustainability. Gen-
+der Place & Culture 17(1): 5–23.
+Harrowell E, Davies T and Disney T (2018) Mak-
+ing space for failure in geographic research.
+Professional Geographer 70(2): 230–238.
+Hartt M, Lee C and Empey-Salisbury M (2024)
+Planning for play? A systematic literature
+review. Journal of Planning Literature 39(1):
+25–35.
+Henriksson M (2019) The ‘I’ in sustainable plan-
+ning: Constructions of users within municipal
+planning for sustainable mobility. In: Scholten
+CL and Joelsson T (eds) Integrating Gender Into
+Transport Planning: From One to Many Tracks.
+Cham: Springer International, pp.177–197.
+Hill Collins P (2009) Black Feminist Thought:
+Knowledge, Consciousness, and the Politics of
+Empowerment, 2nd edn. New York, NY:
+Routledge.
+ILR Worker Institute (2015) ILR and Hollaback!
+release largest analysis of street harassment to
+date. The ILR School. Available at: https://
+www.ilr.cornell.edu/worker-institute/blog/
+research-and-publications/ilr-and-hollaback-
+release-largest-analysis-street-harassment-date
+(accessed 18 October 2023).
+Iudici A, Bertoli L and Faccio E (2017) The ‘invi-
+sible’ needs of women with disabilities in
+transportation systems. Crime Prevention and
+Community Safety 19(3): 264–275.
+Jiro´ n P, Carrasco J-A and Rebolledo M (2020)
+Observing gendered interdependent mobility
+barriers using an ethnographic and time use
+approach. Transportation Research Part A Pol-
+icy and Practice 140: 204–214.
+Joelsson T and Scholten CL (2019) The political
+in transport and mobility: Towards a feminist
+analysis of everyday mobility and transport
+planning. In: Scholten CL and Joelsson T (eds)
+Integrating Gender into Transport Planning:
+From One to Many Tracks. Cham: Springer
+International, pp.1–22.
+Joelsson T, Balkmar D and Henriksson M (2025)
+Mobile caringscapes. Walking as an infrastruc-
+ture of care in disadvantaged neighbourhoods
+in Sweden. Mobilities 20(1): 1–18.
+Joshi S and Bailey A (2023) What happens next?
+Exploring women’s transport motility through
+the
+story
+completion
+method.
+Journal
+of
+Transport Geography 107: 103547.
+Kash G (2020) Transportation professionals’
+visions of transit sexual assault: The problem
+of deproblematizing
+beliefs. Transportation
+Research Part A Policy and Practice 139:
+200–216.
+Kirmani N (2020) Can fun be feminist? Gender,
+space and mobility in Lyari, Karachi. South Asia
+Journal of South Asian Studies 43(2): 319–331.
+Kohl E and McCutcheon P (2015) Kitchen table
+reflexivity: Negotiating positionality through
+everyday talk. Gender Place & Culture 22(6):
+747–763.
+Kusters A (2019) Boarding Mumbai trains: The
+mutual shaping of intersectionality and mobi-
+lity. Mobilities 14(6): 841–858.
+Law R (1999) Beyond ‘women and transport’:
+Towards new geographies of gender and daily
+mobility. Progress in Human Geography 23(4):
+567–588.
+Lawhon M and Truelove Y (2020) Disambiguat-
+ing the southern urban critique: Propositions,
+pathways and possibilities for a more global
+urban studies. Urban Studies 57(1): 3–20.
+Lawson V (2007) Geographies of care and respon-
+sibility. Annals of the Association of American
+Geographers 97(1): 1–11.
+Lepere R and Mlangeni MP (2020) Story circles:
+A conversation on Black Feminist theatre
+practices drawn from creating the play ‘Post-
+cards: Bodily preserves’. Agenda 34(3): 62–73.
+Levy C (2013) Travel choice reframed: ‘Deep dis-
+tribution’ and gender in urban transport. Envi-
+ronment and Urbanization 25(1): 47–63.
+Loukaitou-Sideris A (2020) A gendered view of
+mobility and transport: Next steps and future
+directions. In: Sa´ nchez De Madariaga I and
+Neuman M (eds) Engendering Cities: Design-
+ing Sustainable Urban Spaces for All. Abing-
+don: Routledge, pp.19–37.
+Lowe K (2021) Undone science, funding, and
+positionality in transportation research. Trans-
+port Reviews 41(2): 192–209.
+Lowe K, Barajas J and Coren C (2023) ‘It’s
+annoying, confusing, and it’s irritating’: Lived
+expertise for epistemic justice and understand-
+ing inequitable accessibility. Journal of Trans-
+port Geography 106: 103504.
+Nikolaeva and Shakthi
+221
+
+Lubitow A, Abelson MJ and Carpenter E (2020)
+Transforming mobility justice: Gendered har-
+assment and violence on transit. Journal of
+Transport Geography 82: 102601.
+McEwan C (2002) Postcolonialism. In: Desai V
+and Potter RB (eds) The Companion to Devel-
+opment Studies. London: Arnold, pp.127–131.
+Matrix (2022) Making Space: Women and the
+Manmade Environment. London: Verso Books.
+Mitchell K, Marston SA and Katz C (2003) Intro-
+duction: Life’s work: An introduction, review
+and critique. Antipode 35(3): 415–442.
+Montoya-Robledo V and Escovar-A´ lvarez G
+(2020)
+Domestic
+workers’
+commutes
+in
+Bogota´ : Transportation, gender and social
+exclusion. Transportation Research Part A
+Policy and Practice 139: 400–411.
+Moreira GC and Ceccato VA (2021) Gendered
+mobility and violence in the Sa˜ o Paulo metro,
+Brazil. Urban Studies 58(1): 203–222.
+Moser C (2012) Mainstreaming women’s safety
+in cities into gender-based policy and pro-
+grammes.
+Gender
+and
+Development
+20(3):
+435–452.
+Moser C (2014) Gender planning and develop-
+ment: Revisiting, deconstructing and reflect-
+ing. DPU60 Working Paper Series: Reflections
+No. 165/60, Development Planning Unit, Uni-
+versity College, London.
+Mukherjee S (2017) Troubling positionality: Poli-
+tics of ‘studying up’ in transnational contexts.
+Professional Geographer 69(2): 291–298.
+Mullings B (1999) Insider or outsider, both or nei-
+ther: Some dilemmas of interviewing in a cross-
+cultural setting. Geoforum 30(4): 337–350.
+Mun˜ oz D (2020) An uncomfortable turnstile:
+Bodily exclusion and boarding practices in a
+public transport system. Emotion Space and
+Society 34: 100652.
+Mun˜ oz D (2024) Turnstile politics: Practices of
+care and mobility justice in Santiago’s public
+transport system. Mobilities. Epub ahead of
+print 25 July 2024. DOI: 10.1080/1745010
+1.2024.2380824.
+Nahar S and Cronley C (2021) Transportation
+barriers among immigrant women experien-
+cing intimate partner violence. Transportation
+Research Record: Journal of the Transportation
+Research Board 2675(9): 861–869.
+Nikolaeva A (2024) The politics of non-know-
+ing, smart technology and just mobility tran-
+sitions: A case study and research agenda.
+Environment and Planning F. Epub ahead of
+print
+25
+February
+2024.
+DOI:
+10.1177/
+263498252412.
+Nikolaeva A and Duffhues J (2022) Commoning
+mobility in the age of COVID-19: A dialogue
+between Anna Nikolaeva and Jan Duffhues.
+Applied Mobilities 7(3): 319–326.
+Nikolaeva A, Adey P, Cresswell T, et al. (2019)
+Commoning mobility: Towards a new politics
+of mobility transitions. Transactions of the
+Institute of British Geographers 44(2): 346–360.
+Nikolaeva A, Lin Y-T, Nello-Deakin S, et al.
+(2023) Living without commuting: Experiences
+of a less mobile life under COVID-19. Mobili-
+ties 18(1): 1–20.
+Nordbakke S (2013) Capabilities for mobility
+among urban older women: Barriers, strate-
+gies and options. Journal of Transport Geogra-
+phy 26: 166–174.
+Ortiz C and Millan G (2022) Critical urban peda-
+gogy: Convites as sites of Southern urbanism,
+solidarity construction and urban learning.
+International Journal of Urban and Regional
+Research 46(5): 822–844.
+Ortiz Escalante S and Gutie´ rrez Valdivia B
+(2015) Planning from below: Using feminist
+participatory methods to increase women’s
+participation in urban planning. Gender and
+Development 23(1): 113–126.
+Peake LJ (2017) Feminist methodologies. In:
+Richardson D, Castree N and Goodchild MF
+(eds) International Encyclopedia of Geography,
+1st edn. Malden: Wiley, pp.2331–2340.
+Phadke S (2012) Traversing the city: Some gen-
+dered questions of access in Mumbai. In: Per-
+era N and Tang W (eds) Transforming Asian
+Cities: Intellectual Impasse, Asianising Space
+and Emerging Translocalities. London: Routle-
+dge, pp.177–189.
+Phadke S, Khan S and Ranade S (2011) Why Loi-
+ter? Women and Risk on Mumbai Streets. New
+Delhi: Penguin.
+Plyushteva A and Schwanen T (2018) Care-
+related journeys over the life course: Thinking
+mobility biographies with gender, care and the
+household. Geoforum 97: 131–141.
+222
+Urban Studies 63(2)
+
+Porrazzo A, Samson C and Freudendal-Pedersen
+M (2022) Gender and mobility planning: The
+influence of national culture on planning pro-
+cesses. Case Studies on Transport Policy 10(2):
+1102–1109.
+Porter G (2011) ‘I think a woman who travels a
+lot is befriending other men and that’s why
+she travels’: Mobility constraints and their
+implications for rural women and girls in sub-
+Saharan Africa. Gender Place & Culture 18(1):
+65–81.
+Porter G, Blaufuss K and Acheampong FO (2012)
+Gendered patterns of IMT adoption and use:
+Learning from action research. Research in
+Transportation Economics 34(1): 11–15.
+Priya Uteng T (2021) Gender gaps in urban mobi-
+lity and transport planning. In: Periera RHM
+and Boisjoly G (eds) Social Issues in Transport
+Planning: Advances in Transport Policy and
+Planning. San Diego, CA: Elsevier, pp.33–69.
+Priya Uteng T and Turner J (2019) Addressing
+the linkages between gender and transport in
+low- and middle-income countries. Sustainabil-
+ity 11(17): 4555.
+Priya Uteng T, Singh YJ, Lam T, et al. (2019)
+Safety and daily mobilities of urban women—
+Methodologies to confront the policy of ‘invi-
+sibility. In: Lucas K, Martens K and Di
+Ciommo F (eds) Measuring Transport Equity.
+Amsterdam: Elsevier, pp.187–202.
+Raghuram P, Madge C and Noxolo P (2009)
+Rethinking responsibility and care for a post-
+colonial world. Geoforum 40(1): 5–13.
+Ratnam C (2019) Listening to difficult stories:
+Listening as a research methodology. Emotion
+Space and Society 31: 18–25.
+Ravensbergen L, Buliung R and Laliberte´
+N
+(2019) Toward feminist geographies of cycling.
+Geography Compass 13(7): e12461.
+Ravensbergen L, Fournier J and El-Geneidy A
+(2023) Exploratory analysis of mobility of care
+in Montreal, Canada. Transportation Research
+Record 2677(1): 1499–1509.
+Rice G (2010) Reflections on interviewing elites.
+Area 42(1): 70–75.
+Robinson J (2006) Ordinary Cities: Between Mod-
+ernity and Development. London: Routledge.
+Robinson J and Roy A (2016) Debate on global
+urbanisms and the nature of urban theory.
+International Journal of Urban and Regional
+Research 40(1): 181–186.
+Rose G (1993) Feminism and Geography: The
+Limits of Geographical Knowledge. Minneapo-
+lis, MN: University of Minnesota Press.
+Roy A (2009) The 21st-century metropolis: New
+geographies of theory. Regional Studies 43(6):
+819–830.
+Roy A and Ong A (eds) (2011) Worlding Cities:
+Asian Experiments and the Art of Being Global.
+Chichester: Wiley-Blackwell.
+Rydin Y (2007) Re-examining the role of knowl-
+edge within planning theory. Planning Theory
+6(1): 52–68.
+Ryghaug M, Suboticˇ ki I, Smeds E, et al. (2023) A
+social sciences and humanities research agenda
+for transport and mobility in Europe: Key
+themes and 100 research questions. Transport
+Reviews 43(4): 755–779.
+Salimbeni A (2023) Urban piss-ups. The collective
+filmmaking of parodic urban fables to study
+and contest gender spatial discriminations.
+Gender Place & Culture 30(12): 1759–1784.
+Sa´ nchez de Madariaga I and Zucchini E (2019)
+Measuring mobilities of care, a challenge for
+transport agendas. In: Scholten CL and Joels-
+son T (eds) Integrating Gender Into Transport
+Planning: From One to Many Tracks. Cham:
+Springer International Publishing, pp.145–173.
+Sandercock L and Forsyth A (1992) A gender
+agenda: New directions for planning theory.
+Journal of the American Planning Association
+58(1): 49–59.
+Schultheiss M-E, del Puppo F, Cle´ ment G, et al.
+(2024) Data Domotopia: Introduction to the
+quantitative
+survey.
+Transportation
+51:
+1831–1855.
+Schwanen T (2018a) Geographies of transport
+III: New spatialities of knowledge production?
+Progress in Human Geography 42(3): 463–472.
+Schwanen T (2018b) Towards decolonised knowl-
+edge about transport. Palgrave Communica-
+tions 4(79): 1–6.
+Schwanen T (2021) Achieving just transitions to
+low-carbon urban mobility. Nature Energy
+6(7): 685–687.
+Shahrokni N (2020) Women in Place: The Politics
+of Gender Segregation in Iran. Oakland, CA:
+University of California Press.
+Nikolaeva and Shakthi
+223
+
+Shaker R (2021) ‘Saying nothing is saying some-
+thing’: Affective encounters with the Muslim
+other in Amsterdam public transport. Annals
+of the American Association of Geographers
+111(7): 1–2148.
+Shakibaei S and Vorobjovas-Pinta O (2024)
+Access to urban leisure: Investigating mobility
+justice for transgender and gender diverse peo-
+ple on public transport. Leisure Sciences 46(5):
+639–657.
+Shakthi S (2020) Confronting my many-hued self:
+An autoethnographic analysis of skin colour
+across multiple geographies. Emotion Space
+and Society 37: 100732.
+Shakthi S (2022) Beyond respectability? Office
+taxis and gendered automobility in urban
+India. Mobilities 17(6): 836–849.
+Sheller M (2018) Mobility Justice: The Politics of
+Movement in an Age of Extremes. London:
+Verso.
+Siemiatycki M, Enright T and Valverde M
+(2020) The gendered production of infra-
+structure.
+Progress
+in
+Human
+Geography
+44(2): 297–314.
+Singh YJ (2020) Is smart mobility also gender-
+smart?
+Journal
+of
+Gender
+Studies
+29(7):
+832–846.
+Smeds E, Robin E and McArthur J (2020) Night-
+time mobilities and (in)justice in London: Con-
+structing mobile subjects and the politics of
+difference in policy-making. Journal of Trans-
+port Geography 82: 102569.
+Smeds E, Verlinghieri E, Kocsis J, et al. (2023)
+‘Seeing like a citizen’: Rethinking city street
+transformations through the lens of epistemic
+justice. Planning Theory & Practice 24(5):
+697–729.
+Stafford L, Vanik L and Bates LK (2022) Disabil-
+ity justice and urban planning. Planning The-
+ory & Practice 23(1): 101–142.
+Stepanova O and Saldert H (2022) Knowledge
+use analysis as a way to understand planning
+conflicts. Two cases from Gothenburg, Swe-
+den. Cities 124: 103606.
+Sultana F (2007) Reflexivity, positionality and
+participatory
+ethics:
+Negotiating
+fieldwork
+dilemmas in international research. ACME:
+An International Journal for Critical Geogra-
+phies 6(3): 374–385.
+Sweet EL and Ortiz Escalante S (2015) Bringing
+bodies into planning: Visceral methods, fear
+and gender violence. Urban Studies 52(10):
+1826–1845.
+Tara S (2011) Private space in public transport:
+Locating gender in the Delhi metro. Economic
+and Political Weekly 46(51): 71–74.
+Tolia-Kelly DP (2016) Feeling and being at the
+(postcolonial) museum: Presencing the affec-
+tive politics of ‘race’ and culture. Sociology
+50(5): 896–912.
+Tronto J (2017) There is an alternative: Homines
+curans and the limits of neoliberalism. Interna-
+tional Journal of Care and Caring 1(1): 27–43.
+Verlinghieri E and Schwanen T (2020) Transport
+and mobility justice: Evolving discussions.
+Journal of Transport Geography 87: 102798.
+Whitzman C, Shaw M, Andrew C, et al. (2009)
+The effectiveness of women’s safety audits.
+Security Journal 22(3): 205–218.
+Williams MJ (2020) The possibility of care-full
+cities. Cities 98: 102591.
+Wood A (2015) The politics of policy circulation:
+Unpacking the relationship between South Afri-
+can and South American cities in the adoption
+of bus rapid transit. Antipode 47(4): 1062–1079.
+Yossa N, Kim C, Pojani D, et al. (2024) Is public
+transit meeting the needs of women? A gender
+audit of two Asian metro systems. Journal of
+Urban Design 29(3): 318–341.
+224
+Urban Studies 63(2)

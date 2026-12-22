@@ -1,0 +1,161 @@
+review_id,paper_id,group,model_decision,model_rank,model_score,decision_stage,model_reason
+R001,P1278,excluded sample,exclude,,6.9,"abstract, Sonnet",EC1_technical
+R002,P0711,near miss 91-130,include,110.0,71.2,"abstract, Sonnet",
+R003,P0325,top 90,include,76.0,78.8,"abstract, Sonnet",
+R004,P0617,near miss 91-130,include,108.0,71.2,full text,
+R005,P0138,top 90,include,19.0,88.8,"abstract, Sonnet",
+R006,P0348,near miss 91-130,include,111.0,71.2,"abstract, Sonnet",
+R007,P0223,top 90,include,77.0,78.1,"abstract, Sonnet",
+R008,P0616,near miss 91-130,include,125.0,72.5,"abstract, Haiku",
+R009,P0332,top 90,include,20.0,88.8,"abstract, Sonnet",
+R010,P1364,excluded sample,exclude,,17.5,"abstract, Haiku",EC1_technical
+R011,P0358,top 90,include,65.0,79.4,"abstract, Sonnet",
+R012,P1056,excluded sample,exclude,,2.5,"abstract, Haiku",EC1_technical
+R013,P0747,top 90,include,29.0,85.6,"abstract, Sonnet",
+R014,P1247,top 90,include,70.0,78.8,"abstract, Sonnet",
+R015,P1377,near miss 91-130,include,101.0,73.8,"abstract, Sonnet",
+R016,P0570,top 90,include,45.0,83.1,"abstract, Sonnet",
+R017,P0614,near miss 91-130,include,115.0,66.9,"abstract, Sonnet",
+R018,P0453,top 90,include,52.0,82.5,"abstract, Sonnet",
+R019,P1310,top 90,include,18.0,89.4,"abstract, Sonnet",
+R020,P1358,top 90,include,25.0,86.2,"abstract, Sonnet",
+R021,P0860,top 90,include,53.0,81.9,"abstract, Sonnet",
+R022,P1276,top 90,include,4.0,93.1,"abstract, Sonnet",
+R023,P0931,top 90,include,11.0,91.2,"abstract, Sonnet",
+R024,P0510,excluded sample,exclude,,53.8,"abstract, Haiku",EC7_knowledge_city_economy
+R025,P0622,top 90,include,87.0,76.2,"abstract, Sonnet",
+R026,P0674,top 90,include,31.0,85.0,"abstract, Sonnet",
+R027,P0178,top 90,include,47.0,83.1,"abstract, Sonnet",
+R028,P0241,excluded sample,exclude,,10.0,"abstract, Haiku",EC1_technical
+R029,P1073,near miss 91-130,include,112.0,70.0,"abstract, Sonnet",
+R030,P0105,top 90,include,60.0,80.6,"abstract, Sonnet",
+R031,P0485,top 90,include,64.0,79.4,"abstract, Sonnet",
+R032,P0237,top 90,include,78.0,78.1,"abstract, Sonnet",
+R033,P0209,top 90,include,21.0,88.8,"abstract, Sonnet",
+R034,P0654,excluded sample,exclude,,9.4,"abstract, Sonnet",IC1_knowledge
+R035,P0197,top 90,include,62.0,80.0,"abstract, Sonnet",
+R036,P0852,top 90,include,89.0,76.2,"abstract, Sonnet",
+R037,P0070,excluded sample,exclude,,17.5,"abstract, Haiku",EC1_technical
+R038,P0210,excluded sample,exclude,,53.8,"abstract, Sonnet",IC2_urban
+R039,P0390,near miss 91-130,include,97.0,75.0,"abstract, Sonnet",
+R040,P0307,near miss 91-130,include,98.0,75.0,"abstract, Sonnet",
+R041,P0629,top 90,include,46.0,83.1,"abstract, Sonnet",
+R042,P0220,near miss 91-130,include,103.0,73.8,"abstract, Sonnet",
+R043,P0750,top 90,include,73.0,78.8,"abstract, Sonnet",
+R044,P1126,excluded sample,exclude,,10.0,"abstract, Haiku",EC1_technical
+R045,P0902,top 90,include,68.0,78.8,"abstract, Sonnet",
+R046,P1007,top 90,include,3.0,93.8,"abstract, Sonnet",
+R047,P0944,near miss 91-130,include,116.0,66.3,"abstract, Sonnet",
+R048,P0987,top 90,include,59.0,80.6,"abstract, Sonnet",
+R049,P0815,near miss 91-130,include,96.0,75.0,"abstract, Sonnet",
+R050,P0539,top 90,include,48.0,82.5,"abstract, Sonnet",
+R051,P1346,excluded sample,exclude,,5.0,"abstract, Haiku",EC1_technical
+R052,P1194,top 90,include,10.0,91.9,"abstract, Sonnet",
+R053,P0020,excluded sample,exclude,,50.0,"abstract, Sonnet",EC7_knowledge_city_economy
+R054,P0239,top 90,include,17.0,89.4,"abstract, Sonnet",
+R055,P0604,top 90,include,74.0,78.8,"abstract, Sonnet",
+R056,P0606,top 90,include,8.0,92.5,full text,
+R057,P1224,top 90,include,6.0,93.1,"abstract, Sonnet",
+R058,P0175,near miss 91-130,include,100.0,75.0,"abstract, Sonnet",
+R059,P1463,excluded sample,exclude,,7.5,"abstract, Sonnet",EC1_technical
+R060,P0959,near miss 91-130,include,94.0,75.0,"abstract, Sonnet",
+R061,P1119,top 90,include,85.0,76.9,"abstract, Sonnet",
+R062,P0120,excluded sample,exclude,,36.2,"abstract, Haiku",IC1_knowledge
+R063,P0057,excluded sample,exclude,,46.2,"abstract, Haiku",EC7_knowledge_city_economy
+R064,P0923,excluded sample,exclude,,10.0,"abstract, Sonnet",EC1_technical
+R065,P0705,top 90,include,55.0,81.2,"abstract, Sonnet",
+R066,P1092,near miss 91-130,include,93.0,75.0,"abstract, Sonnet",
+R067,P0127,top 90,include,90.0,76.2,"abstract, Sonnet",
+R068,P0482,near miss 91-130,include,123.0,72.5,"abstract, Haiku",
+R069,P0572,top 90,include,35.0,85.0,full text,
+R070,P1450,top 90,include,34.0,85.0,"abstract, Sonnet",
+R071,P0503,near miss 91-130,include,107.0,71.9,"abstract, Sonnet",
+R072,P0123,top 90,include,51.0,82.5,"abstract, Sonnet",
+R073,P0728,near miss 91-130,include,113.0,69.4,"abstract, Sonnet",
+R074,P0339,top 90,include,5.0,93.1,"abstract, Sonnet",
+R075,P0440,near miss 91-130,include,127.0,72.5,"abstract, Haiku",
+R076,P0760,near miss 91-130,include,102.0,73.8,"abstract, Sonnet",
+R077,P0251,top 90,include,30.0,85.6,"abstract, Sonnet",
+R078,P0164,top 90,include,24.0,86.9,"abstract, Sonnet",
+R079,P1260,excluded sample,exclude,,21.2,"abstract, Haiku",EC1_technical
+R080,P0480,top 90,include,54.0,81.9,"abstract, Sonnet",
+R081,P1032,excluded sample,exclude,,12.5,"abstract, Haiku",EC1_technical
+R082,P0192,top 90,include,82.0,77.5,"abstract, Sonnet",
+R083,P0846,excluded sample,exclude,,10.0,"abstract, Sonnet",EC1_technical
+R084,P1165,excluded sample,exclude,,33.8,"abstract, Haiku",IC3_multistakeholder
+R085,P0463,top 90,include,88.0,76.2,"abstract, Sonnet",
+R086,P0095,top 90,include,38.0,84.4,"abstract, Sonnet",
+R087,P0489,top 90,include,27.0,86.2,"abstract, Sonnet",
+R088,P1352,excluded sample,exclude,,10.0,"abstract, Sonnet",EC1_technical
+R089,P0928,top 90,include,2.0,93.8,"abstract, Sonnet",
+R090,P0776,top 90,include,12.0,90.6,"abstract, Sonnet",
+R091,P0380,near miss 91-130,include,129.0,72.5,"abstract, Haiku",
+R092,P0859,near miss 91-130,include,118.0,73.8,"abstract, Haiku",
+R093,P0764,near miss 91-130,include,106.0,72.5,"abstract, Sonnet",
+R094,P0971,near miss 91-130,include,109.0,71.2,"abstract, Sonnet",
+R095,P0136,top 90,include,9.0,91.9,"abstract, Sonnet",
+R096,P0143,near miss 91-130,include,105.0,72.5,"abstract, Sonnet",
+R097,P0516,near miss 91-130,include,128.0,72.5,"abstract, Haiku",
+R098,P0365,top 90,include,69.0,78.8,"abstract, Sonnet",
+R099,P0981,near miss 91-130,include,121.0,72.5,"abstract, Haiku",
+R100,P0982,near miss 91-130,include,122.0,72.5,"abstract, Haiku",
+R101,P0831,near miss 91-130,include,114.0,68.8,"abstract, Sonnet",
+R102,P1054,top 90,include,43.0,83.8,"abstract, Sonnet",
+R103,P0418,top 90,include,72.0,78.8,"abstract, Sonnet",
+R104,P0096,top 90,include,75.0,78.8,"abstract, Sonnet",
+R105,P0930,top 90,include,44.0,83.1,"abstract, Sonnet",
+R106,P0100,top 90,include,63.0,79.4,"abstract, Sonnet",
+R107,P0074,top 90,include,28.0,86.2,"abstract, Sonnet",
+R108,P0166,top 90,include,56.0,81.2,"abstract, Sonnet",
+R109,P0800,top 90,include,86.0,76.9,"abstract, Sonnet",
+R110,P0661,top 90,include,83.0,77.5,"abstract, Sonnet",
+R111,P0484,top 90,include,67.0,78.8,"abstract, Sonnet",
+R112,P1223,top 90,include,71.0,78.8,"abstract, Sonnet",
+R113,P0474,top 90,include,81.0,77.5,"abstract, Sonnet",
+R114,P0875,excluded sample,exclude,,10.0,"abstract, Haiku",EC1_technical
+R115,P1409,excluded sample,exclude,,2.5,"abstract, Sonnet",EC1_technical
+R116,P1405,excluded sample,exclude,,17.5,"abstract, Haiku",EC1_technical
+R117,P1384,top 90,include,15.0,90.0,"abstract, Sonnet",
+R118,P1100,near miss 91-130,include,120.0,72.5,"abstract, Haiku",
+R119,P0107,near miss 91-130,include,99.0,75.0,"abstract, Sonnet",
+R120,P0561,top 90,include,33.0,85.0,"abstract, Sonnet",
+R121,P0170,excluded sample,exclude,,12.5,"abstract, Haiku",EC1_technical
+R122,P1044,excluded sample,exclude,,5.0,"abstract, Haiku",EC1_technical
+R123,P0739,top 90,include,1.0,93.8,"abstract, Sonnet",
+R124,P0269,top 90,include,79.0,78.1,"abstract, Sonnet",
+R125,P0753,near miss 91-130,include,95.0,75.0,"abstract, Sonnet",
+R126,P0301,excluded sample,exclude,,5.0,"abstract, Sonnet",EC1_technical
+R127,P0176,top 90,include,39.0,84.4,"abstract, Sonnet",
+R128,P0278,top 90,include,23.0,87.5,"abstract, Sonnet",
+R129,P0835,top 90,include,61.0,80.0,"abstract, Sonnet",
+R130,P1386,top 90,include,14.0,90.0,"abstract, Sonnet",
+R131,P0665,top 90,include,57.0,81.2,"abstract, Sonnet",
+R132,P0885,top 90,include,36.0,85.0,"abstract, Sonnet",
+R133,P0601,near miss 91-130,include,126.0,72.5,"abstract, Haiku",
+R134,P0834,top 90,include,26.0,86.2,"abstract, Sonnet",
+R135,P0648,near miss 91-130,include,119.0,72.5,"abstract, Haiku",
+R136,P0171,near miss 91-130,include,104.0,73.1,"abstract, Sonnet",
+R137,P0749,top 90,include,16.0,90.0,"abstract, Sonnet",
+R138,P1155,near miss 91-130,include,117.0,73.8,"abstract, Haiku",
+R139,P0310,near miss 91-130,include,130.0,72.5,"abstract, Haiku",
+R140,P0697,top 90,include,66.0,78.8,"abstract, Sonnet",
+R141,P0793,top 90,include,37.0,84.4,"abstract, Sonnet",
+R142,P0830,excluded sample,exclude,,42.5,"abstract, Haiku",IC1_knowledge
+R143,P0314,top 90,include,58.0,81.2,"abstract, Sonnet",
+R144,P0592,excluded sample,exclude,,30.0,"abstract, Haiku",IC1_knowledge
+R145,P0116,top 90,include,80.0,77.5,"abstract, Sonnet",
+R146,P0556,top 90,include,42.0,83.8,full text,
+R147,P0542,top 90,include,49.0,82.5,"abstract, Sonnet",
+R148,P0799,top 90,include,22.0,87.5,"abstract, Sonnet",
+R149,P1288,excluded sample,exclude,,5.0,"abstract, Haiku",EC1_technical
+R150,P0275,top 90,include,50.0,82.5,"abstract, Sonnet",
+R151,P0933,top 90,include,13.0,90.6,"abstract, Sonnet",
+R152,P1383,near miss 91-130,include,124.0,72.5,"abstract, Haiku",
+R153,P1042,top 90,include,7.0,92.5,"abstract, Sonnet",
+R154,P0636,excluded sample,exclude,,48.8,"abstract, Haiku",IC3_multistakeholder
+R155,P0786,near miss 91-130,include,91.0,75.6,"abstract, Sonnet",
+R156,P1227,top 90,include,40.0,83.8,"abstract, Sonnet",
+R157,P0200,near miss 91-130,include,92.0,75.6,"abstract, Sonnet",
+R158,P0146,top 90,include,32.0,85.0,"abstract, Sonnet",
+R159,P0715,top 90,include,41.0,83.8,"abstract, Sonnet",
+R160,P0571,top 90,include,84.0,76.9,"abstract, Sonnet",

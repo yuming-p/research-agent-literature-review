@@ -1,0 +1,201 @@
+paper_id,haiku_decision,haiku_score,why
+P0339,include,96.2,top
+P0928,include,93.8,top
+P1007,include,93.8,top
+P0656,include,93.8,top
+P0931,include,91.2,top
+P1198,include,91.2,top
+P0136,include,90.0,top
+P0138,include,90.0,top
+P1276,unsure,90.0,top
+P1054,unsure,90.0,top
+P1384,include,90.0,top
+P1386,include,90.0,top
+P1358,unsure,90.0,top
+P0209,include,90.0,top
+P0715,include,90.0,top
+P1074,include,90.0,top
+P0332,include,90.0,top
+P0987,include,90.0,top
+P1224,include,90.0,top
+P0749,include,90.0,top
+P0674,include,87.5,top
+P0239,include,87.5,top
+P1194,include,87.5,top
+P0237,unsure,87.5,top
+P0128,unsure,87.5,top
+P0501,include,87.5,top
+P0933,include,87.5,top
+P0739,include,87.5,top
+P0278,include,87.5,top
+P0556,include,87.5,top
+P0446,unsure,86.2,top
+P0453,include,86.2,top
+P0776,include,85.0,top
+P1235,include,85.0,top
+P1042,include,85.0,top
+P0489,include,85.0,top
+P1310,include,85.0,top
+P0799,include,85.0,top
+P0747,include,83.8,top
+P0123,include,83.8,top
+P1247,include,82.5,top
+P0159,include,82.5,top
+P0561,include,82.5,top
+P0164,include,82.5,top
+P0251,include,82.5,top
+P0604,include,82.5,top
+P1450,include,82.5,top
+P0275,unsure,82.5,top
+P0220,unsure,82.5,top
+P0146,include,82.5,top
+P0176,include,81.2,top
+P0570,include,81.2,top
+P0095,include,81.2,top
+P0960,unsure,81.2,top
+P0539,include,81.2,top
+P0542,include,81.2,top
+P0543,include,81.2,top
+P0930,include,81.2,top
+P0074,include,81.2,top
+P0269,include,81.2,top
+P0629,include,81.2,top
+P0307,include,81.2,top
+P0178,include,81.2,top
+P0314,include,81.2,top
+P0885,include,80.0,top
+P1139,include,80.0,top
+P0563,include,80.0,top
+P0197,include,80.0,top
+P0753,include,78.8,top
+P0503,include,78.8,top
+P0760,include,78.8,top
+P1227,include,78.8,top
+P0793,include,78.8,top
+P0902,include,78.8,top
+P0834,include,78.8,top
+P0720,include,78.8,top
+P0484,include,78.8,top
+P0800,include,78.8,top
+P0365,include,78.8,top
+P0381,include,78.8,top
+P0821,unsure,78.8,top
+P1223,include,78.8,top
+P0661,include,77.5,top
+P0831,include,77.5,top
+P0358,include,77.5,top
+P0410,include,77.5,top
+P0534,include,77.5,top
+P0105,unsure,77.5,top
+P0127,include,77.5,top
+P1377,include,77.5,top
+P0474,include,77.5,top
+P0116,include,77.5,top
+P0606,unsure,77.5,top
+P1255,include,77.5,top
+P0192,include,77.5,top
+P0750,include,76.2,top
+P0852,include,76.2,top
+P0860,include,76.2,top
+P0325,include,76.2,top
+P0835,include,76.2,top
+P0348,include,76.2,top
+P0711,include,76.2,top
+P1402,include,76.2,top
+P1411,include,76.2,top
+P0728,include,76.2,top
+P0485,include,76.2,top
+P0736,include,76.2,top
+P0959,include,76.2,top
+P1394,include,76.2,top
+P0944,include,76.2,top
+P0100,include,76.2,top
+P1046,unsure,76.2,top
+P0480,include,76.2,top
+P0143,include,76.2,top
+P0463,include,76.2,top
+P0455,include,76.2,top
+P0764,unsure,76.2,top
+P0697,include,76.2,top
+P0200,include,76.2,top
+P0418,include,76.2,top
+P0171,include,76.2,top
+P0175,include,76.2,top
+P0326,unsure,75.0,top
+P0622,include,75.0,top
+P0638,include,75.0,top
+P0390,include,75.0,top
+P1257,unsure,75.0,top
+P1092,include,75.0,top
+P0107,include,75.0,top
+P0572,unsure,75.0,top
+P0481,include,75.0,top
+P0786,include,75.0,top
+P0571,include,75.0,top
+P0971,include,75.0,top
+P0554,include,75.0,top
+P0096,include,75.0,top
+P0614,include,75.0,top
+P0815,include,75.0,top
+P0665,include,75.0,top
+P0653,include,75.0,top
+P0741,unsure,75.0,top
+P0705,include,75.0,top
+P1119,include,75.0,top
+P0166,include,75.0,top
+P0223,include,75.0,top
+P1073,include,75.0,top
+P1455,unsure,73.8,top
+P1365,unsure,73.8,top
+P0296,include,73.8,top
+P0617,unsure,73.8,top
+P0301,exclude,5.0,recall check
+P0923,exclude,10.0,recall check
+P0340,exclude,20.0,recall check
+P0470,exclude,23.8,recall check
+P1295,exclude,12.5,recall check
+P0276,exclude,12.5,recall check
+P0046,exclude,43.8,recall check
+P1406,exclude,2.5,recall check
+P1352,exclude,10.0,recall check
+P0300,exclude,12.5,recall check
+P0970,exclude,2.5,recall check
+P0856,exclude,25.0,recall check
+P0066,exclude,48.8,recall check
+P0343,exclude,27.5,recall check
+P1110,exclude,21.2,recall check
+P0426,exclude,18.8,recall check
+P1337,exclude,18.8,recall check
+P0703,exclude,12.5,recall check
+P1298,exclude,28.7,recall check
+P0854,exclude,25.0,recall check
+P0630,exclude,12.5,recall check
+P0624,exclude,15.0,recall check
+P1206,exclude,37.5,recall check
+P1040,exclude,2.5,recall check
+P1268,exclude,2.5,recall check
+P1278,exclude,8.8,recall check
+P0249,exclude,17.5,recall check
+P0609,exclude,12.5,recall check
+P0727,exclude,8.8,recall check
+P1039,exclude,12.5,recall check
+P1067,exclude,2.5,recall check
+P0526,exclude,23.8,recall check
+P1463,exclude,12.5,recall check
+P0948,exclude,2.5,recall check
+P0042,exclude,22.5,recall check
+P1434,exclude,15.0,recall check
+P1083,exclude,17.5,recall check
+P1202,exclude,21.2,recall check
+P0893,exclude,58.8,recall check
+P1417,exclude,38.8,recall check
+P1129,exclude,5.0,recall check
+P0234,exclude,12.5,recall check
+P0603,exclude,21.2,recall check
+P0589,exclude,35.0,recall check
+P1409,exclude,2.5,recall check
+P1097,exclude,5.0,recall check
+P0020,exclude,53.8,recall check
+P0822,exclude,17.5,recall check
+P0897,exclude,75.0,recall check
+P0419,exclude,35.0,recall check

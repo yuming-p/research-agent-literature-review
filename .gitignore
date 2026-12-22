@@ -11,10 +11,5 @@ wheels/
 
 # Data and secrets (Scopus licence; never commit)
 .env
-data/raw/
-data/fulltext/
-data/interim/
-data/output/
 runs/cache/
-runs/transcripts/
 .DS_Store
