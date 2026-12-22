@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data and secrets (Scopus licence; never commit)
+.env
+data/raw/
+data/fulltext/
+data/interim/
+data/output/
+runs/cache/
+runs/transcripts/
+.DS_Store

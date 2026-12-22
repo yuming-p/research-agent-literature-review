@@ -1,0 +1,20 @@
+[project]
+name = "research-agent-literature-review"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.24.0",
+    "claude-agent-sdk>=0.2.201",
+    "httpx>=0.29.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pymupdf<2",
+    "pyyaml>=6.0.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

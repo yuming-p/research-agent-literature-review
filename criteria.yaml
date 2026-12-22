@@ -1,0 +1,107 @@
+# Screening criteria. The prompt in prompts/screen_abstract.md is built from this file.
+# Changing this file changes the prompt hash, so cached responses are not reused.
+
+working_title: >
+  A process perspective on knowledge management in multi-stakeholder
+  urban development/planning
+
+research_questions:   # used for the relevance subscores
+  RQ1: >
+    What are the dominant knowledge processes addressed by multi-stakeholder
+    urban planning and transition literature?
+  RQ2: >
+    What (inter)organisational enablers support or hinder the successful
+    implementation of these knowledge processes in multi-stakeholder urban
+    collaboration ecosystems?
+
+knowledge_families:   # from her Scopus search string, plus knowledge types
+  creation: [creation, production, generation, co-creation, co-production]
+  storing: [store, storage, document, capture, codify, preserve, retention, archive, repository]
+  sharing: [transfer, sharing, exchange, dissemination, diffusion]
+  application: [application, use, reuse, utilisation, uptake, implementation]
+  management: [knowledge management, knowledge governance, organisational memory, institutional memory]
+  learning: [social learning, organisational learning, institutional learning,
+             collaborative learning, reflexive learning, double-loop learning, triple-loop learning]
+  types: [tacit, explicit, other knowledge types]
+
+inclusion:            # all must be "met" to include
+  IC1_knowledge:
+    rule: >
+      Knowledge processes, knowledge types or knowledge management are an
+      explicit focus: part of the aim, research question, framework or main
+      findings. A mention only in the conclusions, recommendations or as a
+      passing phrase (e.g. "using local knowledge") does not count.
+  IC2_urban:
+    rule: >
+      Explicit urban transition, planning, development or transformation
+      context.
+  IC3_multistakeholder:
+    rule: >
+      At least two different kinds of actor (e.g. city government, companies,
+      NGOs, citizens, researchers, utilities). Cross-sector and
+      transdisciplinary collaboration count; it need not combine academic
+      disciplines.
+
+exclusion:            # any "met" excludes
+  EC1_technical:
+    rule: Purely technical or engineering paper (sensors, IoT, machine learning, models) without a social or organisational knowledge focus.
+  # EC2 (no explicit knowledge dimension) = IC1 not met
+  # EC3 (not directly about urban transformation) = IC2 not met
+  EC4_policy_mobilities:
+    rule: Focus on policy mobilities (policies travelling between cities).
+  EC5_only_participation:
+    rule: >
+      Only public participation, citizen engagement, citizen science,
+      indigenous or community knowledge, with no other kind of stakeholder.
+      Citizens together with e.g. city government or companies is NOT excluded.
+  EC6_researcher_citizen:
+    rule: Only researcher–citizen interaction (e.g. participatory action research with no other stakeholders).
+  EC7_knowledge_city_economy:
+    rule: Knowledge cities, knowledge-based urban development, knowledge economy or knowledge-based economy.
+
+verdict_rules:
+  - 'Use "unclear" when the text does not say, not "not_met". Silence is never evidence.'
+  - 'Inclusion criteria, "met" or "not_met": give a verbatim quote from the given text.'
+  - 'Exclusion criteria, "met": give a verbatim quote. "not_met" or "unclear": leave quote and reason empty.'
+  - 'Quotes are copied exactly, max ~25 words; "..." may join two fragments of the same sentence.'
+  - 'Reasons are one short sentence about the criterion, never a summary of the paper.'
+
+# Each 0-4, used only for ranking. Three of them double as the grade of an
+# inclusion criterion (IC1 = knowledge_centrality, IC2 = urban_transition_fit,
+# IC3 = stakeholder_depth), so the decision and the ranking stay consistent.
+subscores:
+  knowledge_centrality:   # grades IC1
+    0: knowledge not mentioned, or only as a word
+    1: passing mention (e.g. in conclusions or recommendations only)
+    2: secondary theme alongside a different main focus
+    3: one of the main themes (in the aim, framework or main findings)
+    4: the core focus of the paper
+  rq1_process_fit:
+    0: no knowledge process
+    1: knowledge as a topic or resource, no process described
+    2: a process is named (e.g. "knowledge sharing") but not examined
+    3: one knowledge process is examined (how it is created, shared, stored, applied or learned)
+    4: several knowledge processes, or how they unfold, are analysed
+  rq2_enablers:
+    0: none
+    1: enablers or barriers mentioned in passing
+    2: some enablers or barriers identified, not organisational
+    3: (inter)organisational enablers or barriers identified
+    4: (inter)organisational enablers or barriers are a main finding or analytic focus
+  stakeholder_depth:      # grades IC3
+    0: one actor type
+    1: several actor types named only
+    2: interaction between actor types described
+    3: collaboration between actor types examined
+    4: the multi-stakeholder collaboration itself is the object of analysis
+  urban_transition_fit:   # grades IC2
+    0: no urban context
+    1: urban only as background or location
+    2: clear urban planning or development context
+    3: urban transition or transformation is a main theme
+    4: urban transition, planning or transformation is central to the study
+
+confidence: "high = the abstract settles every criterion; medium = one criterion needed judgement; low = several unclear"
+
+excluded_document_types: [Book chapter, Book, Note, Retracted]
+literature_reviews: include and label   # filterable column, not excluded

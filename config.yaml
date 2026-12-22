@@ -1,0 +1,82 @@
+# Run settings. Criteria are in criteria.yaml, prompts in prompts/.
+
+paths:
+  raw: data/raw/20261012_1748results.csv
+  interim: data/interim
+  fulltext: data/fulltext
+  output: data/output
+  manual: data/manual/her_list.csv
+  cache: runs/cache
+  usage: runs/usage.csv
+  batches: runs/batches
+  transcripts: runs/transcripts
+
+# Hard cap on total spend across all paid stages (summed from runs/usage.csv).
+# Every paid script estimates its cost first and refuses to start past this.
+budget_usd: 2.00
+
+# Models. `thinking` and `effort` are sent to the API as-is.
+# Haiku 5.5 accepts thinking disabled (at effort <= high): no hidden reasoning
+# tokens, which keeps output cost down. Claude 5 models no longer accept
+# `temperature`; reproducibility comes from the cache, not from sampling settings.
+models:
+  screen:
+    id: claude-haiku-5-5
+    max_tokens: 2000
+    thinking: {type: disabled}
+    effort: low
+  rescreen:             # independent second judgement on the top of the Haiku ranking
+    id: claude-sonnet-5-5
+    max_tokens: 4000    # Sonnet 5.5 can't disable thinking; room for it plus the JSON
+    thinking: {type: adaptive}
+    effort: low
+  fulltext_agent:
+    id: claude-sonnet-5-5
+    max_turns: 10
+    max_budget_usd_per_paper: 0.10
+
+# USD per million tokens (platform.claude.com/docs/en/about-claude/pricing, Dec 2026).
+# Batch = 50% of these. Cache write: 1h = 2x input, 5m = 1.25x input.
+prices:
+  claude-haiku-5-5:  {input: 0.10, output: 0.50, cache_read: 0.01}
+  claude-sonnet-5-5: {input: 2.00, output: 10.0, cache_read: 0.10}
+  claude-opus-5-5:   {input: 4.00, output: 20.0, cache_read: 0.20}
+
+# Used for cost estimates until real calls have been logged.
+estimate_tokens_per_paper: {input: 2800, output: 700}
+
+pilot_size: 30          # default for `make screen` when LIMIT is not given
+pilot_seed: 7
+
+ranking:
+  cutoff: 90
+  near_miss_until: 130
+  weights:              # must sum to 1; each subscore is 0-4
+    knowledge_centrality: 0.30
+    rq2_enablers: 0.25
+    rq1_process_fit: 0.20
+    stakeholder_depth: 0.15
+    urban_transition_fit: 0.10
+
+# Sonnet re-screen. Selection comes from Haiku's verdicts only and is frozen in
+# data/interim/s03_rescreen_selection.csv on first use. Where Sonnet judged a
+# paper, Sonnet's verdict decides; Haiku's is kept for comparison.
+rescreen:
+  top_n: 150                          # highest Haiku scores among...
+  top_from: [include, unsure]         # ...these Haiku decisions
+  recall_sample: 50                   # random Haiku excludes: does Haiku drop good papers?
+  seed: 11
+
+# Human check of the model (make review / make evaluate-review).
+review:
+  excluded_sample: 30   # random papers the model excluded (S3 or later, not the S2 prefilter)
+  seed: 23
+
+fulltext:
+  enabled: true         # false = abstracts only: S5 and S6 exit straight away.
+  # Sections the agent may read. "Results and discussion" headings count as both.
+  sections: [introduction, methods, results, discussion, conclusion]
+  extra_sections_allowed: 1   # one more on request (e.g. case description, background)
+  max_section_chars: 12000    # longer sections are cut, with a note to the agent
+  openalex_mailto: ""         # optional: an email for OpenAlex's polite pool
+  unpaywall_email: ""         # Unpaywall requires an email; blank = skip Unpaywall
